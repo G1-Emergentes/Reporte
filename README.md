@@ -133,6 +133,18 @@ TB1 (19/09/2026):
 
  ![insights](assets/img/insights1.png)
 
+ TP (05/10/2026):
+
+ ![insights](assets/img/insights2.png)
+
+ TB2 (12/11/2026):
+
+ ![insights](assets/img/insights3.png)
+
+ TF (29/11/2026):
+
+ ![insights](assets/img/insights4.png)
+
 ## **STUDENT OUTCOME**
 
 **ABET – EAC – Student Outcome 3 – Trabajo Multidisciplinario:** Capacidad de comunicarse efectivamente con un rango de audiencias.
