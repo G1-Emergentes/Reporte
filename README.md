@@ -10,7 +10,7 @@
 <h4>1ASI0728 – ARQUITECTURAS DE SOFTWARE EN TECNOLOGIAS EMERGENTES</h4>
 <h4>NRC: 9077</h4>
 <h4>PROFESOR(A): Marino Humberto Jara Palacios</h4>
-<h4>INFORME DE TB2</h4>
+<h4>INFORME DE TF</h4>
 <h4>CICLO: 2026-20</h4>
 
 <br>
@@ -107,6 +107,20 @@
         - Software Deployment Evidence y Team Collaboration Insights.<br>
         - Validation Interviews: Diseño de Entrevistas y Evaluaciones según Heurísticas.<br>
         - Actualización del Student Outcome 3 con las contribuciones de TB2.
+      </td>
+    </tr>
+     <tr>
+      <td>TF</td>
+      <td>29/11/2026</td>
+      <td>
+        - Cabanillas Meza, Jose Mateo <br>
+        - Ortiz Cardenas, Johanna Antuanete <br>
+        - Sánchez Manrique, Italo Ludwing <br>
+        - Sarmiento Medina, Loreley <br>
+        - Zegarra López, Renato Sebastián Rubber
+      </td>
+      <td>
+       
       </td>
     </tr>
   </tbody>
