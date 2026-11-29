@@ -5119,8 +5119,8 @@ Durante la sesión se mostraron las funcionalidades relacionadas con el armario 
 | **Entrevista** | Entrevista de Validación N.º 1 |
 | **Proyecto** | Mirage – ReWear |
 | **Segmento objetivo** | Consumidores de moda |
-| **Entrevistador** | Cárdenas |
-| **Entrevistado** | Participante del segmento objetivo (nombre no especificado) |
+| **Entrevistador** | Johanna Antuanete Ortiz Cardenas |
+| **Entrevistado** | Reyna Ruiz (segmento objetivo Consumidor de moda) |
 | **Fecha** | No especificada |
 | **Duración aproximada** | 5 minutos |
 | **Modalidad** | Demostración de funcionalidades y entrevista |
