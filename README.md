@@ -5806,6 +5806,34 @@ La tercera entrevista de validación estuvo dirigida a una participante del segm
 
 ![Entrevista de validación N.º 3](assets/entrevista_3validacion.PNG)
 
+#### Desarrollo de la entrevista
+
+Se presentó Mirage y se recorrieron las mismas funcionalidades de la entrevista anterior: inicio de sesión, armario digital, generación del modelo 3D de un accesorio, creación de outfits, generación del look, comunidad, perfil y chat de estilista. Al finalizar, se solicitó a la participante su opinión general y posibles mejoras.
+
+#### Análisis de las respuestas
+
+| **Aspecto evaluado** | **Respuesta u observación del entrevistado** | **Análisis** |
+|---|---|---|
+| **Interfaz** | Le gustó la interfaz de la aplicación. | El diseño visual es bien recibido por el segmento. |
+| **Facilidad de uso** | Consideró que la aplicación es fácil de entender. | La navegación entre funcionalidades resulta intuitiva para un usuario nuevo. |
+| **Funcionalidades** | Le gustaron todas las funcionalidades presentadas. | El conjunto de funcionalidades responde a lo que espera la participante. |
+| **Comunidad** | Propuso perfiles especiales para celebridades que publiquen sus outfits, indicando dónde conseguir las prendas o qué prendas similares existen. | Oportunidad de usar la comunidad como fuente de inspiración y de compra. |
+
+#### Hallazgos principales
+
+1. **Interfaz clara y fácil de entender:** la participante no tuvo dificultades para comprender el funcionamiento de la aplicación.
+2. **Valoración positiva de todas las funcionalidades.**
+3. **Interés en perfiles de celebridades:** quiere replicar los outfits de figuras públicas y saber de dónde provienen sus prendas o cuáles se les parecen.
+
+#### Recomendaciones de mejora
+
+- **Incorporar perfiles verificados de celebridades e influencers** en la comunidad, con sus outfits publicados.
+- **Asociar cada prenda de estos outfits a su origen o a prendas similares**, lo que se alinea con las tiendas aliadas (US20 y US22).
+
+#### Conclusión de la entrevista
+
+La entrevista confirma que la interfaz de Mirage es clara y que sus funcionalidades resultan atractivas para el segmento. Coincide con la entrevista N.º 2 en que la comunidad debe permitir conseguir las prendas de los outfits que se observan, en este caso a partir de perfiles de celebridades, lo que refuerza la integración con tiendas aliadas como siguiente línea de evolución del producto.
+
 **Evidencia audiovisual:** [Entrevista de validación N.º 3 de Mirage – YouTube](https://www.youtube.com/watch?v=Avin84up124)
 
 
