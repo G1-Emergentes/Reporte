@@ -6156,7 +6156,7 @@ Durante la sesión se mostraron las funcionalidades relacionadas con el armario 
 | **Segmento objetivo** | Consumidores de moda |
 | **Entrevistador** | Johanna Antuanete Ortiz Cardenas |
 | **Entrevistado** | Reyna Ruiz (segmento objetivo Consumidor de moda) |
-| **Fecha** | No especificada |
+| **Fecha** | 30/11/2026 |
 | **Duración aproximada** | 5 minutos |
 | **Modalidad** | Demostración de funcionalidades y entrevista |
 | **Evidencia** | [Ver entrevista en YouTube](https://www.youtube.com/watch?v=YJrrvDJYsFw) |
