@@ -128,7 +128,7 @@
         - Guion de validación basado en user goals y plantilla de registro de entrevistas.<br>
         - Conclusiones contrastadas con Problem Statement, Assumptions e Hypothesis Statements, más el Roadmap.<br>
         - Bibliografía en APA ampliada.<br>
-        - Anexos: Videos de Exposiciones, Términos y Condiciones de Servicio y Enlaces de artefactos.<br>
+        - Anexos: Términos y Condiciones de Servicio y Enlaces de artefactos.<br>
         - Student Outcome actualizado con las conclusiones del TF.<br>
         - Sprint 2 y Video About-the-Team.<br>
       </td>
@@ -153,7 +153,7 @@ TB1 (19/09/2026):
 
  TF (29/11/2026):
 
- ![insights](assets/tf/insights4.PNG)
+ ![insights](assets/insight_4.PNG)
 
 ## **STUDENT OUTCOME**
 
@@ -180,7 +180,7 @@ TP: Participé en el desarrollo del proyecto realizando los diagramas C4, defini
 
 TB2: Participé comunicando al equipo los avances del Sprint 1 relacionados con el desarrollo del User Auth Service, explicando la implementación de los endpoints de autenticación, la configuración del backend y su integración con los servicios de Mirage. Asimismo, coordiné aspectos técnicos para facilitar la integración de los componentes desarrollados.<br><br>
 
-TF: <br><br>
+TF: Expliqué al equipo y en la sustentación el API Gateway, la experiencia de tiendas con códigos QR y el despliegue de la Landing Page y del gateway en Render.<br><br>
 
 <b>Ortiz Cardenas, Johanna Antuanete</b><br>
 TB1: Participé explicando el Attribute-Driven Design (drivers, decisiones de diseño y escenarios de calidad) al equipo y en la sustentación.<br><br>
@@ -189,16 +189,16 @@ TP: Participé explicando al equipo y en la sustentación los diagramas de clase
 
 TB2: Participé comunicando los avances técnicos del Virtual Try-On Service, explicando la generación de modelos tridimensionales mediante SPAR3D y la integración de funcionalidades relacionadas con el probador virtual. Asimismo, coordiné con el equipo las decisiones de implementación y las mejoras necesarias para el funcionamiento del servicio.<br><br>
 
-TF: <br><br>
+TF: Conduje las entrevistas de validación con usuarios del segmento de consumidores de moda, adaptando la explicación de Mirage a participantes sin perfil técnico.<br><br>
 
 <b>Sánchez Manrique, Italo Ludwing</b><br>
 TB1: Participé comunicando los hallazgos de entrevistas, needfinding y ubiquitous language en las revisiones del equipo.<br><br>
 
-TP: <br><br>
+TP: Ayudé en el proyecto comunicando al equipo los avances de los capítulos de diseño táctico y de experiencia de usuario, y participé en la revisión de los diagramas y prototipos antes de la sustentación.<br><br>
 
 TB2: Participé comunicando y coordinando los avances del Sprint 1, explicando al equipo la organización del Sprint Planning, Sprint Backlog y las evidencias de desarrollo, pruebas, documentación de APIs y despliegue. Asimismo, presenté los avances de la aplicación móvil y los servicios implementados, facilitando la comunicación de los resultados técnicos para el Sprint Review.<br><br>
 
-TF: <br><br>
+TF: Expliqué al equipo el despliegue del stack de Mirage en AWS EC2 con Docker y el acceso a la versión web mediante el túnel SSH.<br><br>
 
 <b>Sarmiento Medina, Loreley</b><br>
 TB1: Participé presentando el perfil de la startup, el proceso Lean UX y los segmentos objetivo ante el equipo y el docente.<br><br>
@@ -207,7 +207,7 @@ TP: Participé explicando al equipo y durante la sustentación las decisiones de
 
 TB2: Participé comunicando al equipo los avances del Virtual Try-On Service, explicando la implementación de la prueba virtual de accesorios y el almacenamiento de modelos tridimensionales mediante Supabase Storage. Asimismo, compartí las decisiones técnicas relacionadas con el procesamiento de imágenes y la integración del servicio con las funcionalidades de Mirage.<br><br>
 
-TF: <br><br>
+TF: Expliqué al equipo el despliegue del IAM Service en Render y los escenarios BDD del Sprint 2, y coordiné la revisión final del informe.<br><br>
 
 <b>Zegarra López, Renato Sebastián Rubber</b><br>
 TB1: Participé exponiendo el Event Storming y el modelado estratégico de DDD al equipo.<br><br>
@@ -216,7 +216,7 @@ TP: Participé en el desarrollo del proyecto elaborando los diagramas C4, defini
 
 TB2: Participé comunicando los avances de la aplicación móvil de Mirage y su integración con los servicios desarrollados durante el Sprint 1. Expliqué al equipo los principales flujos implementados, como la gestión del armario digital, la generación y almacenamiento de outfits y las funcionalidades iniciales del probador virtual, coordinando las mejoras necesarias para la experiencia de usuario.<br><br>
 
-TF: <br><br>
+TF: Expliqué al equipo el Social Interaction Service, la generación de looks con IA y el despliegue del Digital Closet y del Social Interaction Service en Render.<br><br>
 
 </td>
 
@@ -242,7 +242,7 @@ TP: Documenté en el proyecto los diagramas C4, los sistemas tecnológicos y los
 
 TB2: Contribuí con la documentación técnica del User Auth Service, incluyendo la descripción de los endpoints de autenticación, la configuración del backend y los aspectos relacionados con la integración de servicios. Asimismo, participé en el registro de avances técnicos mediante GitHub, facilitando la trazabilidad de los cambios realizados durante el sprint.<br><br>
 
-TF: <br><br>
+TF: Documenté el API Gateway, la guía de integración para tiendas y el flujo de n8n de la Landing Page.<br><br>
 
 <b>Ortiz Cardenas, Johanna Antuanete</b><br>
 TB1: Me encargué de redactar la sección de Attribute-Driven Design del informe (4.1).<br><br>
@@ -251,16 +251,16 @@ TP: Me encargué de elaborar y redactar los Domain Layer Class Diagrams y el Dat
 
 TB2: Contribuí con la documentación de los avances del Virtual Try-On Service, describiendo la generación de modelos 3D mediante SPAR3D, los endpoints del servicio y las funcionalidades implementadas para la visualización de prendas. Asimismo, registré cambios en GitHub, permitiendo mantener evidencia del desarrollo y la evolución del servicio.<br><br>
 
-TF: <br><br>
+TF: Redacté el registro y el análisis de las entrevistas de validación, con sus hallazgos y recomendaciones.<br><br>
 
 <b>Sánchez Manrique, Italo Ludwing</b><br>
 TB1: Me encargué de redactar las secciones de entrevistas, needfinding y ubiquitous language del informe (2.2 a 2.4).<br><br>
 
-TP: <br><br>
+TP: Ayudé en el proyecto revisando la redacción de los capítulos de diseño táctico y de experiencia de usuario, y apoyé en la organización de los diagramas y prototipos del informe.<br><br>
 
 TB2: Me encargué de desarrollar y organizar la documentación correspondiente al Sprint 1 de Mirage, incluyendo Sprint Planning, Sprint Backlog, Development Evidence, Testing Suite Evidence, Services Documentation Evidence, Software Deployment Evidence, Execution Evidence y Team Collaboration Insights. Asimismo, documenté los avances de los servicios backend y de la aplicación móvil mediante tablas de commits, capturas de Swagger UI y evidencias de ejecución. También participé en la elaboración de las secciones de entrevistas de validación y evaluación heurística, manteniendo la estructura y coherencia del informe en Markdown dentro del repositorio de GitHub.<br><br>
 
-TF: <br><br>
+TF: Documenté el despliegue en AWS EC2, incluyendo la configuración de la instancia, de Docker y de los puertos de acceso.<br><br>
 
 <b>Sarmiento Medina, Loreley</b><br>
 TB1: Me encargué de redactar el perfil de la startup, el Lean UX y el análisis de competidores del informe (1.1 a 2.1).<br><br>
@@ -269,7 +269,7 @@ TP: Me encargué de desarrollar y documentar el capítulo de Solution UX Design,
 
 TB2: Contribuí con la documentación técnica del Virtual Try-On Service, registrando los avances relacionados con la implementación de la prueba virtual de accesorios, el almacenamiento de archivos GLB y la integración con Supabase Storage. Asimismo, documenté los cambios realizados mediante commits en GitHub, facilitando la comprensión de las funcionalidades implementadas y su integración con Mirage.<br><br>
 
-TF: <br><br>
+TF: Redacté el Sprint 2 del informe (planning, backlog, evidencias de pruebas y documentación de servicios) y los escenarios Gherkin de la comunidad.<br><br>
 
 <b>Zegarra López, Renato Sebastián Rubber</b><br>
 TB1: Me encargué de redactar la sección de Domain-Driven Design con Event Storming del informe (4.2.2 a 4.2.5).<br><br>
@@ -278,7 +278,7 @@ TP: Documenté los diagramas C4, los sistemas tecnológicos y los wireframes des
 
 TB2: Contribuí con la documentación de los avances de la aplicación móvil de Mirage, describiendo las funcionalidades implementadas para la gestión de prendas, generación de recomendaciones y administración de outfits. Asimismo, participé en el registro de cambios mediante GitHub y en la organización de evidencias visuales que muestran la ejecución de las principales pantallas y flujos desarrollados durante el Sprint 1.<br><br>
 
-TF: <br><br>
+TF: Documenté el contrato OpenAPI del Social Interaction Service y los endpoints de generación de looks y foto corporal.<br><br>
 
 </td>
 
@@ -460,9 +460,8 @@ TF: <br><br>
   
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
-  - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
-  - [Anexo B. Términos y Condiciones de Servicio](#anexo-b-términos-y-condiciones-de-servicio)
-  - [Anexo C. Enlaces de artefactos](#anexo-c-enlaces-de-artefactos)
+  - [Anexo A. Términos y Condiciones de Servicio](#anexo-a-términos-y-condiciones-de-servicio)
+  - [Anexo B. Enlaces de artefactos](#anexo-b-enlaces-de-artefactos)
 
 # CAPÍTULO I: Introducción
 
@@ -1540,6 +1539,40 @@ Garantice atributos de calidad esenciales como rendimiento, escalabilidad y segu
 Permita una integración confiable con actores externos como tiendas aliadas y proveedores de autenticación, sin comprometer la disponibilidad del resto de la plataforma.
 
 Asimismo, este proceso de diseño está orientado a satisfacer las necesidades de los dos segmentos objetivo del producto: los usuarios finales interesados en moda y las tiendas aliadas que buscan mayor visibilidad para sus catálogos, brindándoles una plataforma que centralice el armario digital, mejore la exploración de estilo y conecte de forma práctica el comercio físico con la experiencia del usuario.
+
+#### Papel de las tecnologías emergentes en Mirage
+
+Las tecnologías emergentes son el núcleo de la propuesta de valor de Mirage: permiten que el usuario vea cómo le quedan sus prendas antes de usarlas, reciba recomendaciones basadas en su propio armario y pruebe accesorios sin tenerlos físicamente. La siguiente tabla resume el papel de cada una en la solución.
+
+| **Tecnología emergente** | **Uso en Mirage** | **Papel en la propuesta de valor** |
+|---|---|---|
+| **IA generativa de imágenes** (FLUX.2 klein en Cloudflare Workers AI) | Genera el look del usuario combinando de una a tres prendas de su armario sobre su propia fotografía. | Reduce la inseguridad al probar estilos nuevos, el problema que los usuarios confirmaron en las entrevistas de validación. |
+| **Modelos de lenguaje y RAG** (NVIDIA API y Neon con pgvector) | El agente estilista recupera prendas del armario, conocimiento de estilo y ejemplos de outfits mediante búsqueda semántica, y genera recomendaciones en lenguaje natural según la ocasión y el clima. | Convierte el armario digital en recomendaciones personalizadas que se apoyan en las prendas que el usuario ya posee. |
+| **Visión computacional** (Google Gemini API y avatar worker) | Valida las fotografías, detecta la categoría de los accesorios y estima las proporciones corporales a partir de una foto de cuerpo completo. | Reduce el registro manual y prepara los datos para el avatar y la prueba virtual. |
+| **Reconstrucción 3D** (SPAR3D de Stability AI) | Genera el modelo GLB de un accesorio a partir de una sola fotografía. | Permite explorar los accesorios en 3D y usarlos en la prueba virtual. |
+| **Realidad aumentada** | Superpone el modelo 3D de los lentes sobre el rostro del usuario con la cámara del dispositivo. | Permite probar accesorios en tiempo real antes de usarlos o comprarlos. |
+| **Servicios cloud gestionados** (Supabase, Neon, Render y Cloudflare) | Autenticación, bases de datos, almacenamiento privado, cómputo de IA y publicación de los productos digitales. | Permite escalar cada microservicio sin administrar servidores propios. |
+| **Automatización de flujos** (n8n) | Orquesta las notificaciones a tiendas aliadas y el envío de recomendaciones por mensajería. | Conecta Mirage con los canales que ya usan tiendas y usuarios sin acoplar los Web Services a cada proveedor. |
+
+#### Uso de n8n en Mirage
+
+n8n es una plataforma de automatización de flujos de trabajo, de código abierto y autoalojable, que conecta servicios mediante nodos y webhooks. En Mirage se utiliza como capa de integración con canales de mensajería, de modo que los Web Services publican eventos o exponen sus APIs y n8n decide a qué canal y con qué formato se entrega cada mensaje. Se identifican dos procesos.
+
+**1. Atención de solicitudes de alianza de tiendas (Landing Page).** Cuando una tienda envía el formulario de contacto de la Landing Page, el backend registra la solicitud en Neon y envía un webhook autenticado con un token a n8n, con el identificador de la solicitud, el nombre de la tienda y la fecha. El flujo de n8n avisa al equipo ReWear en un canal privado de Discord y envía a la tienda un mensaje de WhatsApp, mediante WhatsApp Business Cloud API, que confirma la recepción de la solicitud e inicia la conversación con el equipo comercial.
+
+**2. Recomendaciones del agente estilista por WhatsApp.** El usuario escribe al número de WhatsApp de Mirage, por ejemplo "¿qué me pongo para clases?". n8n recibe el mensaje mediante el webhook de WhatsApp Business, identifica al usuario por el número vinculado a su perfil, llama al Recommendation Service para generar la recomendación con las prendas de su armario y responde con el outfit sugerido y las imágenes de las prendas. El mismo flujo puede ejecutarse de forma programada para enviar una sugerencia diaria según el clima.
+
+| **Proceso** | **Disparador** | **Flujo en n8n** | **Servicio de Mirage** |
+|---|---|---|---|
+| Solicitudes de alianza de tiendas | Webhook enviado por el backend de la Landing Page al registrar el formulario | Webhook con autenticación por encabezado → aviso al equipo en Discord → mensaje de WhatsApp a la tienda | Landing Page (Express, Prisma y Neon) |
+| Recomendaciones por WhatsApp | Mensaje del usuario en WhatsApp o ejecución programada | WhatsApp Trigger → búsqueda del usuario por número → solicitud HTTP al Recommendation Service → respuesta por WhatsApp | Recommendation Service e IAM Service |
+
+**Justificación.** El uso de n8n se justifica por cuatro razones:
+
+- **Desacoplamiento:** los Web Services no dependen de los proveedores de mensajería. Cambiar o agregar un canal, como pasar de Discord a WhatsApp, se resuelve en el flujo sin modificar ni volver a desplegar los servicios.
+- **Tiempo de respuesta al segmento de tiendas:** cada solicitud de alianza llega de inmediato al equipo y a la tienda, lo que acelera la incorporación de tiendas aliadas.
+- **Acceso al agente desde un canal cotidiano:** el usuario recibe recomendaciones en WhatsApp sin abrir la aplicación, lo que aumenta el uso del agente estilista.
+- **Trazabilidad y reintentos:** n8n registra cada ejecución y permite reintentar las que fallan, sin implementar esa lógica en cada servicio.
 
 ### 4.1.2. Attribute-Driven Design Inputs
 
@@ -4322,10 +4355,10 @@ El sprint se enfoca en **construir la base funcional de Mirage en todos sus prod
 | **Campo** | **Descripción** |
 |---|---|
 | **Sprint #** | Sprint 1 |
-| **Date** | 10-11-26 |
-| **Time** | 6:00 pm |
+| **Date** | 2026-11-10 |
+| **Time** | 06:00 PM |
 | **Location** | Virtual – Google Meet |
-| **Prepared By** | Equipo ReWear |
+| **Prepared By** | Sarmiento Medina, Loreley |
 | **Attendees (Planning Meeting)** | Cabanillas Meza, Jose Mateo (u202311458); Ortiz Cardenas, Johanna Antuanete (u202310358); Sánchez Manrique, Italo Ludwing (u202316967); Sarmiento Medina, Loreley (u202310005); Zegarra López, Renato Sebastián Rubber (u202311558). |
 | **Sprint n - 1 Review Summary** | No aplica, debido a que corresponde al primer Sprint del proyecto Mirage. |
 | **Sprint n - 1 Retrospective Summary** | No aplica, debido a que todavía no se ha realizado una iteración anterior. |
@@ -4369,7 +4402,7 @@ El sprint se enfoca en **construir la base funcional de Mirage en todos sus prod
 | **Infraestructura** | TS06 | Despliegue en infraestructura cloud | 5 | To Do |
 | **Total** | | **30 historias** | **160** | |
 
-Las historias que quedan en In Progress y To Do al cierre del sprint pasan al Sprint 2, donde se priorizan el despliegue de la Landing Page y de los Web Services (US39 a US42 y TS06), por ser el primer punto de contacto de ambos segmentos.
+Las historias que quedan en In Progress y To Do al cierre del sprint regresan al Product Backlog, desde donde el equipo selecciona las que continúan en el Sprint 2 según su valor para el negocio.
 
 ### 7.2.1.2.	Sprint Backlog 1.
 
@@ -5372,16 +5405,6 @@ La siguiente tabla resume las principales actividades relacionadas con el despli
 
 Los servicios C++ (IAM, Digital Closet y Recommendation) se compilan con CMake y se empaquetan para su publicación como Web Services. El Virtual Try-On Service se empaqueta en un contenedor Docker con soporte de GPU.
 
-| **Servicio** | **URL desplegada** |
-|---|---|
-| IAM Service |  |
-| Digital Closet Service |  |
-| Recommendation Service |  |
-| Virtual Try-On Service |  |
-| Landing Page |  |
-
-**Figura 1. Servicios backend de Mirage en ejecución**
-
 #### Mobile Application Deployment – Flutter
 
 La aplicación se compila con `flutter run` sobre un emulador Android, configurando las URLs de los servicios mediante `--dart-define` (`API_BASE_URL`, `CLOSET_BASE_URL`, `RECOMMENDATION_BASE_URL` y `ACCESSORY_3D_BASE_URL`).
@@ -5460,31 +5483,97 @@ Las estadísticas muestran que el trabajo del Sprint 1 se distribuyó entre los 
 
 ### 7.2.2.	Sprint 2
 
+Esta sección presenta el segundo Sprint del equipo **ReWear**. El sprint incorpora la comunidad de Mirage, la generación de looks con inteligencia artificial sobre la foto del usuario, la experiencia de códigos QR de tiendas, el API Gateway que centraliza el acceso a los Web Services y el despliegue de la Landing Page.
+
 #### 7.2.2.1.	Sprint Planning 2.
 
 | **Campo** | **Descripción** |
 |---|---|
 | **Sprint #** | Sprint 2 |
-| **Date** |  |
-| **Time** |  |
-| **Location** |  |
-| **Prepared By** |  |
-| **Attendees (Planning Meeting)** | Cabanillas Meza, Jose Mateo; Ortiz Cardenas, Johanna Antuanete; Sánchez Manrique, Italo Ludwing; Sarmiento Medina, Loreley; Zegarra López, Renato Sebastián Rubber. |
-| **Sprint 1 Review Summary** |  |
-| **Sprint 1 Retrospective Summary** |  |
-| **Sprint 2 Goal** |  |
-| **Sprint 2 Velocity** |  |
-| **Sum of Story Points** |  |
+| **Date** | 2026-11-29 |
+| **Time** | 06:00 PM |
+| **Location** | Virtual – Google Meet |
+| **Prepared By** | Sarmiento Medina, Loreley |
+| **Attendees (Planning Meeting)** | Cabanillas Meza, Jose Mateo (u202311458); Ortiz Cardenas, Johanna Antuanete (u202310358); Sánchez Manrique, Italo Ludwing (u202316967); Sarmiento Medina, Loreley (u202310005); Zegarra López, Renato Sebastián Rubber (u202311558). |
+| **Sprint 1 Review Summary** | El Sprint 1 cerró con 13 historias en Done (52 Story Points): autenticación y perfil, registro y edición de prendas, guardado de outfits, recomendaciones y modelos 3D de accesorios. La Landing Page quedó implementada pero sin desplegar, y 15 historias continuaron en In Progress. |
+| **Sprint 1 Retrospective Summary** | El equipo identificó que el despliegue y las pruebas de aceptación se concentraron al final del sprint. Para el Sprint 2 acordó mantener las pruebas junto a cada funcionalidad, trabajar cada funcionalidad en su propia rama y priorizar el despliegue de los productos. |
+| **Sprint 2 Goal** | **Our focus is on** the Mirage community, AI-generated looks on the user's own photo, the store QR experience and the deployment of the landing page. **We believe it delivers** a social space where fashion consumers share and react to outfits, try on their garments before wearing them and discover store items. **This will be confirmed when** users publish outfits, follow other users, react to posts, generate a look with their garments on their photo, scan a store QR code and visit the deployed landing page. |
+| **Sprint 2 Velocity** | **52 Story Points**, tomando como referencia la velocidad alcanzada en el Sprint 1. |
+| **Sum of Story Points** | **61 Story Points** en 13 historias. Al cierre del sprint, 41 Story Points se encuentran en Done (8 historias) y 20 en In Progress (5 historias). |
+
+#### Historias de usuario del Sprint 2
+
+| **Bounded Context / Producto** | **User Story ID** | **Título** | **Story Points** | **Estado** |
+|---|---|---|:---:|---|
+| **Digital Closet Service** | US27 | Prueba virtual de prendas sobre el avatar personalizado | 13 | Done |
+| **Social Interaction Service** | US35 | Perfil público de armario y outfits | 5 | Done |
+| **Social Interaction Service** | US36 | Seguimiento e interacción con amigos | 3 | Done |
+| **Social Interaction Service** | US38 | Reacciones a outfits de perfil | 2 | Done |
+| **Digital Closet Service** | US11 | Búsqueda y filtrado del armario personal | 3 | Done |
+| **Store Catalog** | US22 | Escaneo de QR de exhibición y prueba previa a la compra | 5 | Done |
+| **Infraestructura** | TS05 | Integración con servicios externos | 5 | Done |
+| **Infraestructura** | TS06 | Despliegue en infraestructura cloud | 5 | Done |
+| **Social Interaction Service** | US37 | Prueba virtual de prendas del armario de un amigo | 8 | In Progress |
+| **Store Catalog** | US10 | Añadido rápido de prendas mediante código QR | 3 | In Progress |
+| **Store Catalog** | US23 | Añadir prenda comercial al armario desde el probador virtual | 3 | In Progress |
+| **Landing Page** | US42 | Registro de alianzas para tiendas (B2B) | 3 | In Progress |
+| **IAM Service (Avatar)** | US26 | Ajuste y refinamiento manual de proporciones corporales | 3 | In Progress |
+| **Total** | | **13 historias** | **61** | |
 
 #### 7.2.2.2.	Sprint Backlog 2.
 
+El Sprint Backlog 2 reúne las 13 historias del sprint, enfocadas en la comunidad, la generación de looks, los códigos QR de tiendas y el despliegue. El avance se gestiona en Trello con las columnas **To Do**, **In Progress** y **Done**.
+
+**Sprint Board URL:** https://trello.com/b/jRyCbHHQ
+
+**Figura 1. Sprint 2 Board de Mirage**
+
+![Sprint 2 Board de Mirage](assets/sprint2_trello.PNG)
+
+##### Sprint Backlog – Task Breakdown
+
+**Sprint #: Sprint 2**
+
+La siguiente tabla detalla las tareas del sprint. Las tareas que continúan desde el Sprint 1 conservan su identificador, y cada tarea se asigna al integrante que registró los commits correspondientes.
+
 | User Story ID | User Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| US27 | Prueba virtual de prendas sobre el avatar personalizado | T51 | Integrate Look Generation in Digital Closet | Generar la imagen del outfit dentro del Digital Closet Service con Cloudflare Workers AI (FLUX.2 klein), reemplazando el worker independiente de visualización. | 6 | Zegarra López, Renato Sebastián Rubber | Done |
+| US27 | Prueba virtual de prendas sobre el avatar personalizado | T57 | Implement Body Photo Endpoints | Implementar en el IAM Service los endpoints para subir, consultar y eliminar la foto corporal del usuario en un bucket privado. | 4 | Zegarra López, Renato Sebastián Rubber | Done |
+| US27 | Prueba virtual de prendas sobre el avatar personalizado | T58 | Save Person Photo in Try-On | Guardar la foto de la persona desde la aplicación y reutilizarla al generar el look del outfit. | 5 | Zegarra López, Renato Sebastián Rubber | Done |
+| US27 | Prueba virtual de prendas sobre el avatar personalizado | T59 | Implement Asynchronous Look Generation Jobs | Procesar la generación de looks como trabajos asíncronos (respuesta 202 y consulta de estado) para no bloquear la aplicación. | 4 | Zegarra López, Renato Sebastián Rubber | Done |
+| US35 | Perfil público de armario y outfits | T60 | Implement Social Interaction Service | Implementar el servicio de perfiles y publicaciones en Node.js y Express con su base de datos en Supabase. | 8 | Zegarra López, Renato Sebastián Rubber | Done |
+| US35 | Perfil público de armario y outfits | T61 | Document Social Interaction API | Publicar el contrato OpenAPI del servicio y su interfaz Swagger UI. | 2 | Zegarra López, Renato Sebastián Rubber | Done |
+| US35 | Perfil público de armario y outfits | T62 | Implement Community, Publish and Profile Screens | Implementar en la aplicación las pantallas de comunidad, publicación de outfits y perfil público. | 8 | Zegarra López, Renato Sebastián Rubber | Done |
+| US35 | Perfil público de armario y outfits | T63 | Implement Discover for You on Home | Mostrar las publicaciones recientes de la comunidad en la pantalla de inicio. | 3 | Zegarra López, Renato Sebastián Rubber | Done |
+| US36 | Seguimiento e interacción con amigos | T64 | Implement Follow and People Search | Implementar la búsqueda de usuarios y las acciones de seguir y dejar de seguir. | 3 | Zegarra López, Renato Sebastián Rubber | Done |
+| US38 | Reacciones a outfits de perfil | T65 | Implement Likes, Comments and Saves | Implementar los "me gusta", comentarios y guardados de las publicaciones. | 4 | Zegarra López, Renato Sebastián Rubber | Done |
+| US37 | Prueba virtual de prendas del armario de un amigo | T66 | Copy Outfit from Community | Copiar las prendas de un outfit publicado al armario propio como referencias para probarlas en el probador virtual. | 4 | Zegarra López, Renato Sebastián Rubber | In Progress |
+| US11 | Búsqueda y filtrado del armario personal | T37 | Implement Closet Filtering | Implementar la búsqueda y el filtrado de prendas por categoría, color y etiquetas. | 4 | Zegarra López, Renato Sebastián Rubber | Done |
+| US10 | Añadido rápido de prendas mediante código QR | T70 | Implement Catalog Import in Digital Closet | Implementar la importación de prendas del catálogo de una tienda al armario del usuario. | 6 | Cabanillas Meza, Jose Mateo | Done |
+| US22 | Escaneo de QR de exhibición y prueba previa a la compra | T71 | Implement Store QR Scanner | Implementar el escaneo de códigos QR de exhibición y adquisición en la aplicación. | 6 | Cabanillas Meza, Jose Mateo | Done |
+| US22 | Escaneo de QR de exhibición y prueba previa a la compra | T73 | Implement Store Catalog Integration | Implementar la API de catálogo de tiendas que resuelve los códigos QR y su guía de integración para tiendas. | 8 | Cabanillas Meza, Jose Mateo | Done |
+| US23 | Añadir prenda comercial al armario desde el probador virtual | T72 | Save Store Item to Closet | Guardar una prenda de exhibición como referencia en el armario del usuario desde el probador virtual. | 3 | Cabanillas Meza, Jose Mateo | In Progress |
+| US42 | Registro de alianzas para tiendas (B2B) | T75 | Link Store API Documentation | Agregar en la sección para tiendas el enlace a la documentación de la API. | 1 | Cabanillas Meza, Jose Mateo | Done |
+| US42 | Registro de alianzas para tiendas (B2B) | T77 | Notify Stores via WhatsApp | Enviar a la tienda un mensaje de WhatsApp desde el flujo de n8n al registrar su solicitud de alianza. | 4 | Cabanillas Meza, Jose Mateo | In Progress |
+| US26 | Ajuste y refinamiento manual de proporciones corporales | T31 | Implement Measurements Screen | Implementar la pantalla de medidas y los endpoints para consultar y actualizar las proporciones corporales. | 5 | Cabanillas Meza, Jose Mateo | In Progress |
+| TS05 | Integración con servicios externos | T74 | Notify Store Requests with n8n | Enviar cada solicitud de alianza a un flujo de n8n que avisa al equipo en Discord. | 4 | Cabanillas Meza, Jose Mateo | Done |
+| TS06 | Despliegue en infraestructura cloud | T25 | Deploy Landing Page | Publicar la Landing Page y el backend de su formulario en Render. | 5 | Cabanillas Meza, Jose Mateo | Done |
+| TS06 | Despliegue en infraestructura cloud | T56 | Deploy IAM Service on Render | Publicar el IAM Service en Render con sus variables de entorno y su conexión a Supabase. | 4 | Sarmiento Medina, Loreley | Done |
+| TS06 | Despliegue en infraestructura cloud | T79 | Deploy Digital Closet and Social Services on Render | Publicar el Digital Closet Service y el Social Interaction Service en Render con sus variables de entorno. | 5 | Zegarra López, Renato Sebastián Rubber | Done |
+| TS06 | Despliegue en infraestructura cloud | T80 | Deploy API Gateway and Store Catalog on Render | Publicar el API Gateway, el Store Catalog Service y la guía de integración para tiendas en Render. | 3 | Cabanillas Meza, Jose Mateo | Done |
+| TS06 | Despliegue en infraestructura cloud | T81 | Deploy Mirage Stack on AWS EC2 | Crear la instancia `mirage-server`, instalar Docker y Docker Compose y ejecutar el stack de Mirage con acceso mediante túnel SSH. | 6 | Sánchez Manrique, Italo Ludwing | Done |
+| — | Technical Task | T67 | Implement API Gateway | Implementar el API Gateway en C++ y Drogon que centraliza el acceso de la aplicación a los Web Services. | 8 | Cabanillas Meza, Jose Mateo | Done |
+| — | Technical Task | T68 | Route Social Interaction through Gateway | Agregar las rutas del Social Interaction Service al gateway. | 2 | Cabanillas Meza, Jose Mateo | Done |
+| — | Technical Task | T69 | Test API Gateway | Desarrollar pruebas unitarias de rutas y una prueba de integración HTTP con servicios simulados. | 4 | Cabanillas Meza, Jose Mateo | Done |
+| — | Technical Task | T82 | Conduct Validation Interviews | Realizar y documentar las entrevistas de validación de la aplicación con usuarios del segmento de consumidores de moda. | 6 | Ortiz Cardenas, Johanna Antuanete | Done |
+| — | Technical Task | T76 | Add BDD Acceptance Tests for Sprint 1 | Agregar los escenarios Gherkin y Step Definitions de las historias del Sprint 1 en la rama `test` de cada Web Service. | 6 | Sarmiento Medina, Loreley | Done |
+| — | Technical Task | T78 | Add BDD Acceptance Tests for Sprint 2 | Escribir los escenarios Gherkin y Step Definitions de US35, US36 y US38 en el Social Interaction Service. | 5 | Sarmiento Medina, Loreley | Done |
+| — | Technical Task | T20 | Perform Sprint Integration Testing | Realizar pruebas de integración entre los servicios disponibles y registrar los resultados obtenidos. | 6 | Sánchez Manrique, Italo Ludwing | In Progress |
 
 #### 7.2.2.3.	Development Evidence for Sprint Review.
 
-La siguiente tabla presenta los commits registrados en los repositorios de producto durante el Sprint 2.
+Durante el Sprint 2 se crearon dos repositorios nuevos en la organización **G1-Emergentes**: `social-interaction-service`, que implementa la comunidad (perfiles, publicaciones, seguidores, "me gusta", comentarios y guardados), y `api-gateway`, que expone un único origen para que la aplicación móvil acceda a los Web Services. En `digital-closet-service` se integró la generación de looks con Cloudflare Workers AI y la importación de prendas desde el catálogo de tiendas; en `iam-service`, la foto corporal del usuario; y en `mi-landing-app`, el aviso de nuevas solicitudes de alianza mediante n8n.
 
 | **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
 |---|---|---|---|---|---|
@@ -5497,10 +5586,160 @@ La siguiente tabla presenta los commits registrados en los repositorios de produ
 | mirage-mobile | features/social_interactions | [f47790d](https://github.com/G1-Emergentes/mirage-mobile/commit/f47790d4722f0d43ac4f4fcf9ec1bf50a5e8d24e) | Feat():Guardar foto de persona | — | 29/11/2026 |
 | mirage-mobile | main | [4eeeb70](https://github.com/G1-Emergentes/mirage-mobile/commit/4eeeb70ae59ab8d0e8d2a43a5d28c1328a450bd0) | update | — | 29/11/2026 |
 | mirage-mobile | main | [2959746](https://github.com/G1-Emergentes/mirage-mobile/commit/295974688be99cfc63e7c25e9e93848bc26b110d) | Update social_repository.dart | — | 29/11/2026 |
+| api-gateway | main | [18da21e](https://github.com/G1-Emergentes/api-gateway/commit/18da21ec6d443ce6bb1bbbf8d02b2f00c9389e5f) | Add Mirage API gateway | — | 29/11/2026 |
+| api-gateway | main | [a53f24b](https://github.com/G1-Emergentes/api-gateway/commit/a53f24bf1759e44d6eb07f2ea0cc15aff5bb5314) | Route Social Interaction through the gateway | — | 29/11/2026 |
+| social-interaction-service | main | [6bdd501](https://github.com/G1-Emergentes/social-interaction-service/commit/6bdd501eb712f15ce65a268e2c858154363f8b4d) | Feat(): Social interactions service | — | 29/11/2026 |
+| social-interaction-service | main | [94ef6f9](https://github.com/G1-Emergentes/social-interaction-service/commit/94ef6f9050ddb24dd3600d25f4747e20f7f00b0f) | Feat():Social Interaction service | — | 29/11/2026 |
+| social-interaction-service | main | [d2edd6b](https://github.com/G1-Emergentes/social-interaction-service/commit/d2edd6ba3f98d4cd6768f2fbd19a209b5706b9b1) | Feat():Add Swagger-ui | — | 29/11/2026 |
+| digital-closet-service | main | [9900c7b](https://github.com/G1-Emergentes/digital-closet-service/commit/9900c7b87d8d44b57795e48ae0a9525bff7fb962) | catalog import | — | 30/11/2026 |
+| mirage-mobile | main | [54c0e9d](https://github.com/G1-Emergentes/mirage-mobile/commit/54c0e9d31e4c508095568b136af36ef376d6d478) | store | — | 30/11/2026 |
+| mi-landing-app | main | [ac2441c](https://github.com/G1-Emergentes/mi-landing-app/commit/ac2441cd9b9271fca6993fe1697ad98ff179b5c8) | updatye | — | 30/11/2026 |
 
 #### 7.2.2.4.	Testing Suite Evidence for Sprint Review.
 
-Durante el Sprint 2 se incorporaron las pruebas de aceptación (BDD) de las historias del Sprint 1, descritas en la sección 7.2.1.4, en la rama `test` de cada Web Service. La siguiente tabla presenta los commits correspondientes.
+Durante el Sprint 2 se incorporaron las pruebas de aceptación (BDD) de las historias del Sprint 1, descritas en la sección 7.2.1.4, en la rama `test` de cada Web Service, y se escribieron los escenarios BDD de las historias de la comunidad (US35, US36 y US38) en el Social Interaction Service. Además, los repositorios nuevos incluyen sus propias pruebas: el Social Interaction Service valida reglas de dominio, rutas HTTP y su contrato OpenAPI con `node --test`, y el API Gateway valida su tabla de rutas y el reenvío HTTP con CTest.
+
+#### Testing Repositories
+
+| **Repositorio** | **Ruta de pruebas** | **Tipo de pruebas** |
+|---|---|---|
+| [social-interaction-service](https://github.com/G1-Emergentes/social-interaction-service) | `tests/` | Unit Tests (dominio), Integration Tests (rutas HTTP) y validación del contrato OpenAPI. |
+| [social-interaction-service](https://github.com/G1-Emergentes/social-interaction-service) | `features/` | Acceptance Tests (BDD) con Cucumber.js. |
+| [api-gateway](https://github.com/G1-Emergentes/api-gateway) | `tests/` | Unit Tests de rutas (C++) e Integration Test HTTP (Python). |
+| [mirage-mobile](https://github.com/G1-Emergentes/mirage-mobile) | `test/social_test.dart` | Widget Tests de la comunidad. |
+
+#### Unit e Integration Tests
+
+| **Repositorio** | **Archivo** | **Clases y comportamientos verificados** |
+|---|---|---|
+| social-interaction-service | `tests/domain.test.js` | Reglas de publicación del dominio `Post`: tipo de publicación, longitud de la descripción y validación de la imagen. |
+| social-interaction-service | `tests/http.test.js` | Rutas de `PostController` y `ProfileController`: rechazo sin token, validación de entradas, publicación de un outfit con enlaces firmados y acciones de seguir y quitar "me gusta" sobre las filas del propio usuario. |
+| social-interaction-service | `tests/openapi.test.js` | Correspondencia entre las rutas implementadas y el contrato `docs/openapi.json`, y acceso a Swagger UI sin token. |
+| api-gateway | `tests/test_routes.cpp` | Validación de la tabla de rutas (`Routes.cpp`) y del servicio destino de cada prefijo. |
+| api-gateway | `tests/test_gateway.py` | Reenvío HTTP a servicios simulados, conservación de errores y respuestas 502 y 504 ante fallas del servicio destino. |
+
+#### Acceptance Tests – BDD
+
+Los escenarios se ejecutan con Cucumber.js contra la aplicación Express del Social Interaction Service, reemplazando Supabase, IAM y Digital Closet por dobles de prueba en memoria, por lo que no requieren base de datos.
+
+**US35 – Perfil público de armario y outfits** (`features/public_profile_posts.feature`)
+
+```gherkin
+@US35
+Feature: Public profile and shared outfits
+  As a Mirage user
+  I want to share my outfits on my public profile
+  So that my friends can explore my style
+
+  Background:
+    Given the social service is running
+
+  Scenario: The community cannot be read without authentication
+    Given the user is not authenticated
+    When the user requests the community feed
+    Then the response status is 401
+    And the error code is "UNAUTHENTICATED"
+
+  Scenario: An authenticated user shares an outfit from the closet
+    Given the user is authenticated
+    And the user has an outfit in the closet
+    When the user shares the outfit with the caption " my look "
+    Then the response status is 201
+    And the post kind is "OUTFIT"
+    And the post caption is "my look"
+    And the post photos are served through signed links
+
+  Scenario: An outfit cannot be shared without choosing it
+    Given the user is authenticated
+    When the user shares an outfit without choosing it
+    Then the response status is 400
+```
+
+**US36 – Seguimiento e interacción con amigos** (`features/follow_friends.feature`)
+
+```gherkin
+@US36
+Feature: Follow friends
+  As a Mirage user
+  I want to follow other users
+  So that I stay connected with their style profiles
+
+  Background:
+    Given the social service is running
+    And the user is authenticated
+
+  Scenario: The user follows another user
+    When the user follows another user
+    Then the response status is 204
+    And the follow relation is saved for the user
+
+  Scenario: The user cannot follow themselves
+    When the user follows their own profile
+    Then the response status is 400
+
+  Scenario: The user stops following another user
+    When the user stops following another user
+    Then the response status is 204
+```
+
+**US38 – Reacciones a outfits de perfil** (`features/outfit_reactions.feature`)
+
+```gherkin
+@US38
+Feature: Reactions to shared outfits
+  As a Mirage user
+  I want to like and comment on the outfits of my friends
+  So that I can interact with their outfits
+
+  Background:
+    Given the social service is running
+    And the user is authenticated
+    And a friend has shared an outfit
+
+  Scenario: The user likes a shared outfit
+    When the user likes the shared outfit
+    Then the response status is 204
+    And the like is saved for the user
+
+  Scenario: The user removes a like
+    When the user removes the like from the shared outfit
+    Then the response status is 204
+
+  Scenario: The user comments on a shared outfit
+    When the user comments "Great combination" on the shared outfit
+    Then the response status is 201
+    And the comment body is "Great combination"
+
+  Scenario: An empty comment is rejected
+    When the user comments "" on the shared outfit
+    Then the response status is 400
+```
+
+#### Step Definitions
+
+Las Step Definitions se encuentran en `features/step_definitions/social.steps.js` y el contexto de prueba en `features/support/world.js`. Cada escenario levanta la aplicación en un puerto libre, envía las solicitudes HTTP del paso **When** y verifica en los pasos **Then** el código de estado, el cuerpo de la respuesta y las operaciones registradas en los dobles de prueba.
+
+```javascript
+When('the user follows another user', async function () {
+  this.calls.length = 0;
+  await this.send('PUT', `/people/${OTHER}/follow`);
+});
+
+Then('the follow relation is saved for the user', function () {
+  const insert = this.calls.find((call) => call[0] === 'insert');
+  assert.deepEqual(insert[2], { follower_id: ME, followee_id: OTHER });
+});
+```
+
+#### Resultados de ejecución
+
+| **Repositorio** | **Herramienta** | **Comando** | **Resultado** |
+|---|---|---|---|
+| social-interaction-service | Node.js Test Runner | `npm test` | 9 pruebas aprobadas |
+| social-interaction-service | Cucumber.js | `npm run test:bdd` | 10 escenarios y 52 pasos aprobados |
+| api-gateway | CTest | `ctest --test-dir out/build/x64-debug` | Pruebas unitarias de rutas aprobadas |
+
+#### Testing Evidence – GitHub Commits
 
 | **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
 |---|---|---|---|---|---|
@@ -5508,23 +5747,266 @@ Durante el Sprint 2 se incorporaron las pruebas de aceptación (BDD) de las hist
 | digital-closet-service | test | [d47691b](https://github.com/G1-Emergentes/digital-closet-service/commit/d47691b4dea69091621551f2e910e6badfbf78ca) | test: agregar tests | Escenarios Gherkin de US07, US09 y US13 con sus Step Definitions para `behave`. | 29/11/2026 |
 | recommendation-service | test | [72c6fbc](https://github.com/G1-Emergentes/recommendation-service/commit/72c6fbc8fae264c9c6225c5b59639d1a40d133a1) | test: agregar tests | Escenarios Gherkin de US15 con sus Step Definitions para `behave`. | 29/11/2026 |
 | virtual-try-on-service | test | [577de49](https://github.com/G1-Emergentes/virtual-try-on-service/commit/577de49fd1eb429b98ee7cc43e1a7eaba7b746bc) | test: agregar tests | Escenarios Gherkin de TS02 y pruebas de aceptación con `pytest-bdd`. | 29/11/2026 |
+| api-gateway | main | [a8005cf](https://github.com/G1-Emergentes/api-gateway/commit/a8005cfa510689a2f91061c3abf91055624a549d) | Add unit tests for route validation | Pruebas unitarias de la tabla de rutas del gateway. | 29/11/2026 |
+| api-gateway | main | [548ba59](https://github.com/G1-Emergentes/api-gateway/commit/548ba594ccacc320af972f761bfbca21f1d1e8b7) | Add gateway HTTP integration test | Prueba de integración HTTP con servicios simulados. | 29/11/2026 |
+| api-gateway | main | [6b83d87](https://github.com/G1-Emergentes/api-gateway/commit/6b83d87edc4fd1330f1a99c44396ff28f3e88c6d) | Cover Social Interaction gateway routing | Cobertura de las rutas del Social Interaction Service. | 29/11/2026 |
+| mirage-mobile | features/social_interactions | [f0fce1c](https://github.com/G1-Emergentes/mirage-mobile/commit/f0fce1c6d66b0597030c7e272c7b2056a430c024) | Feat():Social interactions | Pruebas de widgets de la comunidad (`test/social_test.dart`). | 29/11/2026 |
+| social-interaction-service | test | [847a07b](https://github.com/G1-Emergentes/social-interaction-service/commit/847a07b7c5ff9846a7f050c2bbb40aa9a361230e) | test: agregar tests | Escenarios Gherkin de US35, US36 y US38 con sus Step Definitions para Cucumber.js. | 30/11/2026 |
 
 #### 7.2.2.5.	Execution Evidence for Sprint Review.
 
+En el Sprint 2 la aplicación incorpora la comunidad **Discover for you**, donde los usuarios publican outfits, siguen a otros usuarios, dan "me gusta", comentan y guardan publicaciones; la generación del look con las prendas seleccionadas sobre la foto del usuario; y la experiencia de tiendas, en la que una tienda aliada publica sus productos y genera códigos QR que los usuarios escanean para descubrir un producto o agregarlo a su armario. Además, la Landing Page registra las solicitudes de alianza y las envía al flujo de n8n que avisa al equipo.
+
+**Video de navegación:** https://youtu.be/qEPhjoOKy9A
+
+**Figura 2. Publicación de un producto desde la tienda**
+
+![Publicación de un producto desde la tienda](assets/Store_Create_Prenda.jpeg)
+
+*La Figura 2 muestra la pantalla **My Store**, donde la tienda selecciona su local, registra el SKU, el nombre, la descripción y la categoría del producto, sube su fotografía y lo publica en su catálogo.*
+
+**Figura 3. Código QR generado para un producto publicado**
+
+![Código QR generado para un producto publicado](assets/Qr_tienda.jpeg)
+
+*La Figura 3 muestra el código QR generado al publicar el producto, que la tienda puede copiar para colocarlo en su local o en la etiqueta del producto, y la opción para agregar otro producto.*
+
+**Figura 4. Flujo de n8n para las solicitudes de alianza**
+
+![Flujo de n8n para las solicitudes de alianza](assets/n8n_landing.jpeg)
+
+*La Figura 4 muestra el flujo de n8n de la Landing Page: el nodo **Solicitud guardada** recibe por webhook cada solicitud registrada en el formulario y el nodo **Avisar al equipo** la publica en el canal de Discord del equipo.*
+
 #### 7.2.2.6.	Services Documentation Evidence for Sprint Review.
+
+Durante el Sprint 2 se documentó con OpenAPI el nuevo Social Interaction Service, que publica su contrato en `docs/openapi.json` y lo expone con Swagger UI en la ruta `/docs`, y se actualizaron los contratos de los servicios existentes con los nuevos endpoints. Además, se publicó una guía de integración para que las tiendas aliadas sincronicen su catálogo y generen códigos QR.
+
+#### Social Interaction Service – API Documentation
+
+**Repositorio:** https://github.com/G1-Emergentes/social-interaction-service · **Documentación:** https://mirage-social.onrender.com/docs · **Commit de documentación:** [d2edd6b](https://github.com/G1-Emergentes/social-interaction-service/commit/d2edd6ba3f98d4cd6768f2fbd19a209b5706b9b1)
+
+Todas las rutas usan el prefijo `/api/v1/social` y requieren el encabezado `Authorization: Bearer <access_token>` emitido por el IAM Service. Sin token, la respuesta es `401` con el código `UNAUTHENTICATED`.
+
+| **Verbo** | **Sintaxis de llamada** | **Parámetros** | **Response** |
+|---|---|---|---|
+| GET | `/api/v1/social/me` | — | `200` con el perfil social (`user_id`, `username`, `display_name`, `bio`, `followers`, `following`, `looks`). El perfil se crea en la primera visita. |
+| PUT | `/api/v1/social/me` | Body: `username`, `display_name`, `bio` | `200` con el perfil actualizado; `409` si el nombre de usuario ya existe. |
+| GET | `/api/v1/social/people?q=ana` | Query: `q` (texto a buscar) | `200` con `items`, la lista de perfiles que coinciden. |
+| GET | `/api/v1/social/people/{id}` | Path: `id` (UUID del usuario) | `200` con el perfil y el campo `followed`; `404` si no existe. |
+| PUT | `/api/v1/social/people/{id}/follow` | Path: `id` | `204` al seguir al usuario; `400` si el usuario intenta seguirse a sí mismo. |
+| DELETE | `/api/v1/social/people/{id}/follow` | Path: `id` | `204` al dejar de seguir. |
+| GET | `/api/v1/social/posts?mode=following` | Query: `mode` (`all`, `following` o `saved`), `author`, `q`, `before` | `200` con las publicaciones (`id`, `kind`, `caption`, `image_url`, `pieces`, `author`, `likes`, `comments`, `liked`, `saved`). |
+| POST | `/api/v1/social/posts` | Body: `kind` (`PHOTO`, `OUTFIT` o `LOOK`), `caption`, `photo` (Base64) u `outfit_id` | `201` con la publicación creada y enlaces temporales a sus imágenes; `400` si falta la foto o el outfit. |
+| GET | `/api/v1/social/posts/{id}` | Path: `id` | `200` con la publicación; `404` si no existe. |
+| DELETE | `/api/v1/social/posts/{id}` | Path: `id` | `204` al eliminar una publicación propia; `404` si no es del usuario. |
+| PUT / DELETE | `/api/v1/social/posts/{id}/like` | Path: `id` | `204` al dar o quitar "me gusta". |
+| PUT / DELETE | `/api/v1/social/posts/{id}/save` | Path: `id` | `204` al guardar o quitar de guardados. |
+| GET | `/api/v1/social/posts/{id}/comments` | Path: `id` | `200` con `items`, los comentarios de la publicación. |
+| POST | `/api/v1/social/posts/{id}/comments` | Path: `id`; Body: `body` (máximo 300 caracteres) | `201` con el comentario (`id`, `body`, `author`, `created_at`, `mine`). |
+| DELETE | `/api/v1/social/comments/{id}` | Path: `id` | `204` al eliminar un comentario propio. |
+
+Ejemplo de solicitud y respuesta al publicar un outfit:
+
+```http
+POST /api/v1/social/posts
+Authorization: Bearer <access_token>
+Content-Type: application/json
+
+{ "kind": "OUTFIT", "caption": "Look para clases", "outfit_id": "33333333-3333-3333-3333-333333333333" }
+```
+
+```json
+{
+  "id": "5b1e0c2a-8f6d-4c1e-9a3b-2d7f4e6a1c90",
+  "kind": "OUTFIT",
+  "caption": "Look para clases",
+  "image_url": "https://<supabase>/storage/v1/object/sign/social-images/.../cover",
+  "pieces": [{ "name": "Polo", "category": "TOP", "colors": ["WHITE"], "image_url": "https://<supabase>/.../piece-0" }],
+  "likes": 0,
+  "comments": 0,
+  "liked": false,
+  "saved": false,
+  "mine": true
+}
+```
+
+**Figura 5. Swagger UI del Social Interaction Service**
+
+![Swagger UI del Social Interaction Service](assets/Swagger_Social_Interactions.jpeg)
+
+*La Figura 5 muestra los endpoints de perfiles y publicaciones documentados en Swagger UI, con la autorización mediante el token del IAM Service.*
+
+#### Recommendation Service – API Documentation
+
+**Repositorio:** https://github.com/G1-Emergentes/recommendation-service · **Documentación:** https://mirage-recommendation.onrender.com/docs
+
+| **Verbo** | **Sintaxis de llamada** | **Parámetros** | **Response** |
+|---|---|---|---|
+| GET | `/health` | — | `200` con el estado del servicio y sus capacidades habilitadas. |
+| POST | `/api/v1/recommendations` | Body: `occasion` (obligatorio), `style`, `excluded_garments`, `max_results` | `200` con los outfits generados con prendas del armario y guardados en el historial. |
+| GET | `/api/v1/recommendations` | — | `200` con el historial de recomendaciones del usuario. |
+| GET | `/api/v1/recommendations/{id}` | Path: `id` | `200` con la recomendación; `404` si no pertenece al usuario. |
+| POST | `/api/v1/recommendations/{id}/favorite` | Path: `id`; Body: `favorite` (booleano) | `200` al marcar o quitar la recomendación como favorita. |
+| POST | `/api/v1/recommendations/{id}/reject` | Path: `id`; Body: `reason` | `200` al rechazar la propuesta, que el agente considera en las siguientes sugerencias. |
+
+**Figura 6. Swagger UI del Recommendation Service**
+
+![Swagger UI del Recommendation Service](assets/Swagger_Recommendation.jpeg)
+
+*La Figura 6 muestra la documentación del Recommendation Service, con los endpoints de estado y de recomendaciones protegidos por el token del IAM Service.*
+
+#### Digital Closet Service – Generación de looks
+
+| **Verbo** | **Sintaxis de llamada** | **Parámetros** | **Response** |
+|---|---|---|---|
+| POST | `/api/v1/outfit-visualizations` | Body: `garment_ids` (de una a tres prendas), `recommendation_id` y `person_photo` opcionales | `202` con el identificador del trabajo en estado `PENDING`. |
+| GET | `/api/v1/outfit-visualizations/{id}` | Path: `id` | `200` con el estado del trabajo (`PENDING`, `PROCESSING`, `READY` o `FAILED`). |
+| GET | `/api/v1/outfit-visualizations/{id}/image` | Path: `id` | `200` con la imagen PNG del look cuando el trabajo está en `READY`. |
+
+#### IAM Service – Foto corporal
+
+| **Verbo** | **Sintaxis de llamada** | **Parámetros** | **Response** |
+|---|---|---|---|
+| GET | `/api/v1/body-photo` | — | `200` con `url`, el enlace temporal de la foto; `404` con `body_photo_not_found` si no existe. |
+| POST | `/api/v1/body-photo/upload` | — | `200` con `url`, el enlace para subir la foto JPEG (máximo 8 MB) mediante PUT. |
+| DELETE | `/api/v1/body-photo` | — | `204` al eliminar la foto. |
+
+#### Integración para tiendas aliadas
+
+La guía **Mirage para tiendas** explica a las tiendas aliadas cómo autenticarse con una API key, publicar su primer producto, sincronizar su catálogo y generar los códigos QR de exhibición y venta. Se accede desde la sección para tiendas de la Landing Page y se publica junto con el API Gateway en https://mirage-api-gateway.onrender.com/docs.
+
+**Figura 7. Guía de integración de Mirage para tiendas**
+
+![Guía de integración de Mirage para tiendas](assets/integracion_mirage_tiendas.PNG)
+
+*La Figura 7 muestra la guía de integración con los enlaces a Swagger UI y al contrato OpenAPI, y los dos tipos de credenciales: el token de sesión del dueño de la tienda y la API key con permisos `catalog_write` y `qr_issue`.*
+
+| **Verbo** | **Sintaxis de llamada** | **Parámetros** | **Response** |
+|---|---|---|---|
+| POST | `/api/v1/auth/login` | Body: correo y contraseña de una cuenta Mirage | `200` con el token de la cuenta. |
+| GET | `/api/v1/stores` | — | `200` con las tiendas activas del usuario. |
+| POST | `/api/v1/stores` | Body: datos de la tienda | `201` con la tienda registrada. |
+| PUT | `/api/v1/stores/{storeId}` | Path: `storeId`; Body: datos de la tienda | `200` con la tienda actualizada. |
+| POST | `/api/v1/stores/{storeId}/api-keys` | Path: `storeId`; Body: permisos (`catalog_write`, `qr_issue`) | `201` con la API key emitida, que empieza por `mrg_`. |
+| DELETE | `/api/v1/stores/{storeId}/api-keys/{keyId}` | Path: `storeId`, `keyId` | `204` al revocar la API key. |
+| POST | `/api/v1/stores/{storeId}/catalog/images` | Path: `storeId`; Body: imagen del producto | `201` con la foto pública subida al catálogo. |
+| PUT | `/api/v1/stores/{storeId}/catalog/by-sku/{sku}` | Path: `storeId`, `sku`; Body: nombre, descripción, categoría e imagen | `200` con el producto publicado o actualizado. |
+
+**Figura 8. Swagger UI de la API para tiendas**
+
+![Swagger UI de la API para tiendas](assets/Swagger_tiendas.jpeg)
+
+*La Figura 8 muestra los endpoints de acceso, tiendas, claves de integración y catálogo de la API para tiendas, protegidos con el token de sesión o con la API key de la tienda.*
+
+#### API Gateway – Rutas
+
+| **Rutas** | **Servicio destino** |
+|---|---|
+| `/api/v1/auth/*`, `/api/v1/profiles[/…]` | IAM Service |
+| `/api/v1/garments[/…]`, `/api/v1/outfits[/…]`, `/api/v1/outfit-visualizations[/…]` | Digital Closet Service |
+| `/api/v1/recommendations[/…]`, `/api/v1/conversations[/…]`, `/api/v1/outfit-examples/search` | Recommendation Service |
+| `/api/v1/social/*` | Social Interaction Service |
+| `/api/v1/try-on/garments/…` | Virtual Try-On Service |
 
 #### 7.2.2.7.	Software Deployment Evidence for Sprint Review.
 
+Durante el Sprint 2 el equipo desplegó los productos digitales de Mirage en dos plataformas cloud. En **Render** se publicaron la Landing Page, el API Gateway, el IAM Service, el Digital Closet Service, el Social Interaction Service, el Recommendation Service y el Store Catalog Service, cada uno como Web Service construido desde su repositorio, con sus variables de entorno configuradas en la plataforma. En **AWS** se creó la instancia EC2 `mirage-server`, donde el stack de Mirage se ejecuta en contenedores Docker y se accede a la versión web de la aplicación mediante un túnel SSH.
+
+#### Deployment Activities
+
+| **Actividad** | **Plataforma** | **Descripción** |
+|---|---|---|
+| Despliegue de la Landing Page | Render | Publicación del frontend en Angular y del backend del formulario de alianzas conectado a Neon PostgreSQL. |
+| Despliegue de los Web Services | Render | Construcción de cada servicio desde su repositorio (Dockerfile para los servicios C++ y Node.js para el Social Interaction Service) y configuración de sus variables de entorno de Supabase, Neon, Cloudflare e IAM. |
+| Publicación del API Gateway | Render | Publicación del gateway como punto de entrada único de los Web Services y de la guía de integración para tiendas. |
+| Creación del servidor | AWS EC2 | Creación de la instancia `mirage-server` (t3.small, Ubuntu 24.04 LTS, zona us-east-2b) con un par de llaves para el acceso por SSH. |
+| Configuración de contenedores | AWS EC2 | Instalación de Docker 29.10.1 y Docker Compose v5.8.1 para ejecutar el stack de Mirage. |
+| Integración de notificaciones | n8n | Publicación del flujo que recibe las solicitudes de alianza de la Landing Page y avisa al equipo en Discord. |
+
+#### URLs de los productos desplegados
+
+| **Producto** | **Plataforma** | **URL** |
+|---|---|---|
+| Landing Page | Render | https://mirage-landing-x2ne.onrender.com/ |
+| API Gateway y guía para tiendas | Render | https://mirage-api-gateway.onrender.com |
+| IAM Service | Render | https://mirage-iam.onrender.com |
+| Digital Closet Service | Render | https://mirage-digital-closet.onrender.com/ |
+| Social Interaction Service | Render | https://mirage-social.onrender.com/ |
+| Recommendation Service | Render | https://mirage-recommendation.onrender.com |
+| Store Catalog Service | Render | https://mirage-store-catalog.onrender.com |
+| Flutter Web | AWS EC2 (túnel SSH) | http://127.0.0.1:8094 |
+| API Gateway | AWS EC2 (túnel SSH) | http://127.0.0.1:18088 |
+| Flutter Web | Local | http://127.0.0.1:8092 |
+| API Gateway | Local | http://127.0.0.1:8088 |
+
+Las URLs de AWS corresponden a los puertos del servidor `mirage-server` reenviados al equipo de desarrollo mediante el túnel SSH.
+
+**Figura 9. Landing Page de Mirage desplegada en Render**
+
+![Landing Page de Mirage desplegada en Render](assets/landing_deployada.PNG)
+
+*La Figura 9 muestra la Landing Page publicada en https://mirage-landing-x2ne.onrender.com/, con la propuesta de valor, el menú de navegación, el selector de idioma y los botones de descarga de la aplicación.*
+
+**Figura 10. API Gateway desplegado en Render**
+
+![API Gateway desplegado en Render](assets/apigateway_render.PNG)
+
+*La Figura 10 muestra la guía de integración para tiendas servida por el API Gateway en https://mirage-api-gateway.onrender.com/docs, con la URL base del entorno desplegado.*
+
+**Figura 11. IAM Service desplegado en Render**
+
+![IAM Service desplegado en Render](assets/iam_render.PNG)
+
+*La Figura 11 muestra la documentación Swagger UI del IAM Service publicada en https://mirage-iam.onrender.com/docs, con los endpoints de registro, inicio de sesión, sesión con Google, renovación y cierre de sesión, y recuperación de contraseña.*
+
+**Figura 12. Despliegue del Digital Closet Service en Render**
+
+![Despliegue del Digital Closet Service en Render](assets/render_digitalCloset.jpeg)
+
+*La Figura 12 muestra el despliegue exitoso del Digital Closet Service construido con su Dockerfile y disponible en https://mirage-digital-closet.onrender.com.*
+
+**Figura 13. Despliegue del Social Interaction Service en Render**
+
+![Despliegue del Social Interaction Service en Render](assets/render_social.jpeg)
+
+*La Figura 13 muestra el despliegue exitoso del Social Interaction Service desde el commit `d2edd6b`, con la instalación de dependencias, el arranque del servicio y su URL pública.*
+
+**Figura 14. Recommendation Service desplegado en Render**
+
+![Recommendation Service desplegado en Render](assets/render_recommendation.PNG)
+
+*La Figura 14 muestra la documentación Swagger UI del Recommendation Service publicada en https://mirage-recommendation.onrender.com/docs, con los endpoints de estado y de recomendaciones.*
+
+**Figura 15. Instancia mirage-server en AWS EC2**
+
+![Instancia mirage-server en AWS EC2](assets/deploy_mirage_server_AWS.jpeg)
+
+*La Figura 15 muestra la instancia `mirage-server` de tipo t3.small en ejecución en la zona us-east-2b, con sus tres comprobaciones de estado aprobadas.*
+
+**Figura 16. Acceso por SSH y configuración de Docker en el servidor**
+
+![Acceso por SSH y configuración de Docker en el servidor](assets/Aws_deploy.jpeg)
+
+*La Figura 16 muestra la conexión por SSH al servidor Ubuntu 24.04 LTS en Amazon EC2 y las versiones de Docker y Docker Compose instaladas para ejecutar el stack de Mirage.*
+
 #### 7.2.2.8.	Team Collaboration Insights during Sprint.
+
+Durante el Sprint 2 el trabajo se distribuyó entre los repositorios de producto y el informe. Renato Zegarra desarrolló el Social Interaction Service, la generación de looks y la foto corporal; Mateo Cabanillas, el API Gateway, la experiencia de tiendas con códigos QR y el flujo de n8n de la Landing Page; Italo Sánchez, el despliegue en AWS EC2; Loreley Sarmiento, el despliegue del IAM Service, las pruebas BDD y la documentación del sprint; y Johanna Ortiz, las entrevistas de validación. Los servicios se publicaron en Render y AWS durante el cierre del sprint.
+
+**Figura 17. Project Report – Repository Contributors**
+
+![Contribuciones en el repositorio del informe](assets/insight_4.PNG)
+
+*La Figura 17 muestra las contribuciones de los cinco integrantes en el repositorio del informe (Antuanete01, marckszz, ItaloSanche, loreleysarmiento y ReiZCode), con los commits registrados hasta el 30 de noviembre de 2026.*
 
 
 ## 7.3.	Validation Interviews.
 
-Para validar la propuesta de valor y la experiencia de usuario de **Mirage**, el equipo **ReWear** realizará entrevistas de validación dirigidas a los dos segmentos objetivo identificados: **consumidores de moda** y **tiendas de ropa**.
+Para validar la propuesta de valor y la experiencia de usuario de **Mirage**, el equipo **ReWear** realizó entrevistas de validación dirigidas a los dos segmentos objetivo identificados: **consumidores de moda** y **tiendas de ropa**.
 
-Estas entrevistas permitirán evaluar la facilidad de uso, comprensión de las funcionalidades y utilidad percibida de la Landing Page y la aplicación de Mirage. Asimismo, se buscará identificar dificultades de navegación, oportunidades de mejora y necesidades adicionales de los usuarios.
+Estas entrevistas permitieron evaluar la facilidad de uso, comprensión de las funcionalidades y utilidad percibida de la Landing Page y la aplicación de Mirage. Asimismo, se buscó identificar dificultades de navegación, oportunidades de mejora y necesidades adicionales de los usuarios.
 
-Las sesiones se desarrollarán mediante la interacción directa de los participantes con los prototipos o módulos funcionales disponibles, aplicando preguntas abiertas, tareas guiadas y evaluaciones heurísticas para recopilar información sobre la experiencia de uso.
+Las sesiones se desarrollaron mediante la interacción directa de los participantes con los prototipos o módulos funcionales disponibles, aplicando preguntas abiertas, tareas guiadas y evaluaciones heurísticas para recopilar información sobre la experiencia de uso.
 
 ### 7.3.1.	Diseño de Entrevistas.
 
@@ -5614,7 +6096,7 @@ Durante cada sesión, el equipo observará el comportamiento de los usuarios, re
 | **Método de evaluación** | Observación directa, preguntas abiertas y evaluación mediante los criterios heurísticos establecidos para el proyecto. |
 | **Registro de resultados** | Notas de observación, respuestas de los participantes y evidencias de interacción, previa autorización. |
 
-Para las funcionalidades que aún no se encuentren implementadas, se utilizarán prototipos interactivos, diferenciando los resultados obtenidos mediante simulaciones de aquellos correspondientes a componentes funcionales.
+Las sesiones se realizaron sobre la aplicación funcional, con una cuenta de prueba, y sobre la Landing Page desplegada.
 
 #### Guion de la sesión de validación
 
@@ -5678,6 +6160,8 @@ Durante la sesión se mostraron las funcionalidades relacionadas con el armario 
 | **Duración aproximada** | 5 minutos |
 | **Modalidad** | Demostración de funcionalidades y entrevista |
 | **Evidencia** | [Ver entrevista en YouTube](https://www.youtube.com/watch?v=YJrrvDJYsFw) |
+
+![Entrevista de validación N.º 1](assets/interview_validation1.PNG)
 
 #### Desarrollo de la entrevista
 
@@ -5841,7 +6325,7 @@ La entrevista confirma que la interfaz de Mirage es clara y que sus funcionalida
 
 En esta sección se presenta el proceso de evaluación heurística de la experiencia de usuario de **Mirage**, desarrollado por el equipo **ReWear**. La evaluación tiene como propósito identificar posibles problemas de usabilidad, arquitectura de información y diseño inclusivo en la Landing Page y las interfaces de la aplicación.
 
-El análisis se realizará tomando como referencia el formato establecido en el **Anexo D: UX Heuristics & Principles Evaluation**, considerando las actividades de validación definidas para los segmentos objetivo de consumidores de moda y tiendas de ropa.
+El análisis se realizó tomando como referencia el formato **UX Heuristics & Principles Evaluation** del curso, considerando las actividades de validación definidas para los segmentos objetivo de consumidores de moda y tiendas de ropa.
 
 #### UX Heuristics & Principles Evaluation
 
@@ -5874,21 +6358,19 @@ El alcance de la evaluación comprende las siguientes tareas de interacción con
 | T08 | Localizar el formulario de contacto para tiendas aliadas. | Tiendas de ropa |
 | T09 | Explorar el flujo propuesto de gestión de catálogos. | Tiendas de ropa |
 
-Las funcionalidades que aún no se encuentren implementadas serán evaluadas mediante prototipos interactivos, diferenciando los resultados obtenidos con prototipos de aquellos correspondientes a la aplicación funcional.
+Las tareas se evaluaron durante las tres entrevistas de validación, en las que se recorrió la aplicación con una cuenta de prueba, y sobre la Landing Page desplegada.
 
 #### Tareas no incluidas en esta evaluación
 
-- Publicación completa de catálogos comerciales.
 - Procesamiento de pagos o compras dentro de la plataforma.
 - Prueba virtual avanzada de prendas en tiempo real.
-- Interacciones sociales entre usuarios.
 - Administración de alianzas comerciales en producción.
 
-Estas funcionalidades podrán incorporarse en futuras sesiones de evaluación, conforme avance su implementación.
+Estas funcionalidades no forman parte del alcance actual de Mirage.
 
 #### Escala de severidad
 
-Los problemas identificados se clasificarán mediante la escala de severidad establecida en el formato de evaluación heurística.
+Los problemas identificados se clasificaron mediante la escala de severidad establecida en el formato de evaluación heurística.
 
 | **Nivel** | **Severidad** | **Descripción** |
 |---|---|---|
@@ -5899,30 +6381,30 @@ Los problemas identificados se clasificarán mediante la escala de severidad est
 
 #### Tabla resumen de evaluación heurística
 
-La siguiente tabla presenta ejemplos de posibles problemas que deben revisarse durante las sesiones de validación de Mirage. Los resultados definitivos se registrarán a partir de las observaciones reales de los participantes.
+La siguiente tabla resume los problemas revisados durante las sesiones de validación y la severidad asignada según lo observado.
 
 | **#** | **Problema potencial a evaluar** | **Heurística / Principio** | **Severidad** |
 |---|---|---|---|
-| 1 | El usuario podría no identificar claramente cómo agregar una prenda al armario. | Usability: Reconocimiento antes que recuerdo. | Pendiente |
-| 2 | La aplicación podría no comunicar claramente el estado de generación de un outfit. | Usability: Visibilidad del estado del sistema. | Pendiente |
-| 3 | Los usuarios podrían tener dificultades para regresar desde el probador virtual. | Usability: Libertad y control del usuario. | Pendiente |
-| 4 | Algunas opciones de navegación podrían resultar difíciles de localizar. | Information Architecture: Findability. | Pendiente |
-| 5 | El contraste de determinados elementos podría dificultar su lectura. | Inclusive Design: Experiencias comparables. | Pendiente |
-| 6 | Las tiendas podrían no identificar fácilmente dónde solicitar una alianza comercial. | Information Architecture: Findability. | Pendiente |
+| 1 | Ubicación de la opción para agregar una prenda al armario. | Usability: Reconocimiento antes que recuerdo. | 1 |
+| 2 | Comunicación del estado durante la generación del modelo 3D y del look. | Usability: Visibilidad del estado del sistema. | 2 |
+| 3 | Regreso desde la visualización 3D y el probador virtual. | Usability: Libertad y control del usuario. | 1 |
+| 4 | Localización de las funcionalidades principales. | Information Architecture: Findability. | 1 |
+| 5 | Contraste y legibilidad de textos y botones. | Inclusive Design: Experiencias comparables. | 1 |
+| 6 | Localización de la solicitud de alianza para tiendas. | Information Architecture: Findability. | 1 |
 
 #### Descripción de problemas
 
-Los siguientes registros muestran la estructura que se utilizará para documentar cada problema identificado durante la evaluación.
+A continuación se describe cada problema revisado, con lo observado durante las sesiones y la recomendación correspondiente.
 
 ##### Problema #1: Dificultad para identificar el registro de prendas
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 1 – Problema superficial.
 
 **Heurística:** Usability – Reconocimiento antes que recuerdo.
 
 **Problema:**
 
-Se evaluará si el usuario puede identificar fácilmente la opción para agregar una nueva prenda al armario digital de Mirage, sin necesitar instrucciones adicionales.
+La opción para registrar una prenda se ubica en el armario digital y se reconoce sin instrucciones adicionales. Durante las sesiones no se observaron dificultades para identificarla.
 
 **Recomendación:**
 
@@ -5931,13 +6413,13 @@ Utilizar una acción visible para registrar prendas, acompañada de un ícono re
 
 ##### Problema #2: Falta de claridad durante la generación de outfits
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 2 – Problema menor.
 
 **Heurística:** Usability – Visibilidad del estado del sistema.
 
 **Problema:**
 
-Se verificará si la aplicación comunica adecuadamente al usuario cuándo una recomendación está siendo procesada y cuándo el resultado se encuentra disponible.
+La generación del modelo 3D y la del look con inteligencia artificial requieren varios segundos de espera. En la entrevista N.º 2 la espera fue notoria, por lo que conviene reforzar la información del progreso para que el usuario sepa que el proceso continúa.
 
 **Recomendación:**
 
@@ -5946,13 +6428,13 @@ Incorporar indicadores visuales de carga y mensajes que informen sobre el estado
 
 ##### Problema #3: Dificultad para regresar desde el probador virtual
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 1 – Problema superficial.
 
 **Heurística:** Usability – Libertad y control del usuario.
 
 **Problema:**
 
-Se evaluará si el usuario puede abandonar fácilmente la visualización tridimensional y regresar al armario digital sin perder su contexto de navegación.
+Desde la visualización 3D y el probador virtual el usuario puede regresar al detalle de la prenda y al armario mediante la navegación superior, sin perder su contexto.
 
 **Recomendación:**
 
@@ -5961,13 +6443,13 @@ Incorporar controles de navegación claros que permitan cerrar la visualización
 
 ##### Problema #4: Dificultad para encontrar funcionalidades principales
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 1 – Problema superficial.
 
 **Heurística:** Information Architecture – Findability.
 
 **Problema:**
 
-Se analizará si las opciones del armario digital, recomendaciones y outfits guardados están organizadas de manera comprensible y pueden localizarse sin esfuerzo excesivo.
+Las participantes y el participante consideraron que la aplicación era fácil de entender; la pantalla de inicio da acceso directo a recomendaciones, armario, prueba virtual y comunidad.
 
 **Recomendación:**
 
@@ -5976,13 +6458,13 @@ Organizar las funcionalidades mediante categorías y etiquetas consistentes, pri
 
 ##### Problema #5: Posibles dificultades de accesibilidad visual
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 1 – Problema superficial.
 
 **Heurística:** Inclusive Design – Experiencias comparables.
 
 **Problema:**
 
-Se revisará si los textos, botones e indicadores presentan suficiente contraste, tamaños legibles y alternativas de identificación que no dependan únicamente del color.
+Durante las sesiones no se reportaron problemas de lectura. Se mantiene la recomendación de verificar el contraste de los textos secundarios sobre fondos de color.
 
 **Recomendación:**
 
@@ -5991,13 +6473,13 @@ Mejorar el contraste, mantener tamaños de texto adecuados y utilizar etiquetas 
 
 ##### Problema #6: Dificultad para identificar la solicitud de alianza comercial
 
-**Severidad:** Pendiente de evaluación.
+**Severidad:** 1 – Problema superficial.
 
 **Heurística:** Information Architecture – Findability.
 
 **Problema:**
 
-Se evaluará si los representantes de tiendas pueden encontrar fácilmente la información sobre alianzas comerciales y acceder al formulario de contacto desde la Landing Page.
+La Landing Page desplegada incluye la sección **Para tiendas** en el menú principal, con el formulario de solicitud de alianza y el enlace a la documentación de la API.
 
 **Recomendación:**
 
@@ -6012,13 +6494,8 @@ El video About-the-Product está dirigido a los visitantes de la Landing Page y 
 
 | **Campo** | **Detalle** |
 |---|---|
-| **URL YouTube (incrustado en la Landing Page)** | [https://www.youtube.com/watch?v=rDSOrsWHj3k](https://www.youtube.com/watch?v=rDSOrsWHj3k) |
-| **URL Microsoft Stream** |  |
-| **Duración** |  |
+| **URL YouTube (incrustado en la Landing Page)** | [https://youtu.be/qEPhjoOKy9A](https://youtu.be/qEPhjoOKy9A) |
 
-| **Sección del video** | **Inicio (mm:ss)** | **Descripción** |
-|---|---|---|
-|  | | |
 
 # Conclusiones
 
@@ -6033,7 +6510,7 @@ El Problem Statement planteado al inicio del proyecto fue: *¿Cómo podríamos a
 | **Assumption** | **Resultado observado** | **Estado** |
 |---|---|---|
 | Existe un grupo de personas que no tiene una visión completa de todas las prendas que posee. | Las entrevistas de needfinding (Capítulo II) confirmaron que los consumidores repiten outfits por no recordar las prendas disponibles y dedican tiempo diario a decidir qué vestir. | Confirmado |
-| Organizar las prendas en un armario digital aporta valor al usuario. | En la validación, el participante consideró que la aplicación estaba ordenada y era sencilla de utilizar. | Confirmado parcialmente |
+| Organizar las prendas en un armario digital aporta valor al usuario. | En las tres entrevistas de validación los participantes consideraron la aplicación ordenada y fácil de entender, y uno de ellos la describió como un armario virtual completo. | Confirmado parcialmente |
 | Los outfits generados con prendas del propio usuario son más relevantes que recomendaciones generales. | El Recommendation Service implementa recomendaciones basadas en el armario (RAG con Neon e integración con Digital Closet). La preferencia frente a recomendaciones generales debe medirse con más participantes. | En validación |
 | Registrar las prendas puede requerir demasiado tiempo o esfuerzo (riesgo). | Se mitigó mediante el registro fotográfico con análisis por IA. La validación detectó como mejora la presentación de las fotografías (eliminación del fondo). | Riesgo mitigado parcialmente |
 | La representación 3D y la realidad aumentada son un reto tecnológico que debe evaluarse antes de ser definitivo. | El Virtual Try-On Service genera modelos GLB con SPAR3D y la aplicación implementa el visor 3D y el probador de lentes en RA en Android, validando la viabilidad técnica en hardware estándar. | Confirmado técnicamente |
@@ -6043,14 +6520,14 @@ El Problem Statement planteado al inicio del proyecto fue: *¿Cómo podríamos a
 
 | **Hipótesis** | **Evidencia obtenida** | **Resultado** |
 |---|---|---|
-| H01 – Armario digital | La aplicación permite registrar, listar, filtrar y consultar prendas por categoría; el participante de validación percibió la aplicación como ordenada. | Con sustento |
+| H01 – Armario digital | La aplicación permite registrar, listar, filtrar y consultar prendas por categoría; los participantes de la validación percibieron la aplicación como ordenada y fácil de entender. | Con sustento |
 | H02 – Registro de prendas | El registro fotográfico con IA reduce el esfuerzo; falta medir si los usuarios continúan agregando prendas en el tiempo. | Sustento parcial |
 | H03 – Generación de outfits | Se implementó la generación de outfits con IA y el chat de estilista sobre las prendas del usuario; la preferencia frente a recomendaciones generales requiere más sesiones. | Sustento parcial |
 | H04 – Organización de outfits | Se implementó el guardado, la edición y la consulta de outfits en la aplicación y en el Digital Closet Service. | Con sustento técnico |
 | H05 – Personalización | El Recommendation Service incorpora memoria conversacional y preferencias de estilo; la mejora progresiva de valoraciones no se ha medido aún. | Pendiente de medición |
-| H06 – Prendas de referencia | Las prendas de tiendas aliadas se diseñaron en el bounded context Store Catalog; su implementación queda en el Roadmap. | No validada |
+| H06 – Prendas de referencia | En el Sprint 2 se implementaron la publicación de productos de tiendas, los códigos QR y la importación de prendas de tienda al armario como referencia; dos participantes pidieron poder conseguir las prendas que ven en la comunidad. | Sustento parcial |
 | H07 – Prendas poco utilizadas | No se implementó todavía una métrica de uso por prenda. | No validada |
-| H08 – Visualización tridimensional | Las pruebas técnicas generaron modelos 3D reconocibles de accesorios y el participante señaló la prueba virtual como la funcionalidad de mayor interés. | Con sustento |
+| H08 – Visualización tridimensional | Las pruebas técnicas generaron modelos 3D reconocibles de accesorios y los participantes señalaron la prueba virtual como la funcionalidad de mayor interés, porque reduce la inseguridad al probar estilos nuevos. | Con sustento |
 
 ### Conclusiones sobre el diseño y la implementación
 
@@ -6060,7 +6537,7 @@ En el nivel táctico, el diseño de los seis bounded contexts (Profile, Digital 
 
 Finalmente, el diseño de la Landing Page y de la aplicación móvil, junto con los wireframes, wireflows y mockups, permitió validar visualmente los flujos principales de ambos segmentos antes de la implementación. La Landing Page prioriza dos acciones claras: descargar la aplicación y unirse como tienda aliada. Por su parte, los wireflows evidenciaron que la experiencia de Mirage se organiza en diez flujos coherentes con los bounded contexts definidos, lo que asegura la trazabilidad entre el diseño de dominio, las historias de usuario y las pantallas de la aplicación.
 
-En la implementación, el equipo aplicó GitFlow con ramas `develop`, `feature/*` y Pull Requests en los seis repositorios de producto de la organización G1-Emergentes. Esto permitió integrar de forma colaborativa los avances de los cinco integrantes y mantener la trazabilidad entre historias de usuario, commits y pruebas. Como lección aprendida, el equipo identificó la necesidad de aplicar Conventional Commits de manera uniforme (algunos commits no siguen el formato `tipo(scope): descripción`) y de versionar los escenarios BDD en archivos `.feature` dentro de cada servicio desde el inicio del Sprint.
+En la implementación, el equipo aplicó GitFlow con ramas `develop`, `feature/*` y Pull Requests en los ocho repositorios de producto de la organización G1-Emergentes. Esto permitió integrar de forma colaborativa los avances de los cinco integrantes y mantener la trazabilidad entre historias de usuario, commits y pruebas. Como lección aprendida, el equipo identificó la necesidad de aplicar Conventional Commits de manera uniforme (algunos commits no siguen el formato `tipo(scope): descripción`) y de versionar los escenarios BDD en archivos `.feature` dentro de cada servicio desde el inicio del Sprint.
 
 ### Recomendaciones
 
@@ -6076,15 +6553,17 @@ Respecto a la experiencia de usuario, se recomienda realizar pruebas de usabilid
 |---|---|---|
 | Corto plazo (0–3 meses) | Mirage Mobile Application | Publicación de una beta cerrada en Firebase App Distribution, eliminación automática del fondo de las fotografías de prendas y métricas de uso por prenda (H07). |
 | Corto plazo (0–3 meses) | Recommendation Service | Medición de la tasa de aceptación de recomendaciones (meta inicial: 70 %) y comparación con recomendaciones generales (H03, H05). |
-| Mediano plazo (3–6 meses) | Store Catalog y Landing Page | Implementación del catálogo de tiendas aliadas, códigos QR en tienda física y prendas de referencia en el armario (H06), junto con la validación del modelo de monetización B2B. |
+| Mediano plazo (3–6 meses) | Store Catalog y Landing Page | Ampliación del catálogo de tiendas aliadas, búsqueda de prendas similares a las de la comunidad, perfiles de celebridades y notificaciones por WhatsApp mediante n8n, junto con la validación del modelo de monetización. |
 | Mediano plazo (3–6 meses) | Virtual Try-On Service | Extensión del probador virtual de accesorios a prendas sobre el avatar personalizado y optimización del tiempo de generación 3D. |
-| Largo plazo (6–12 meses) | Social Interactions | Comunidad, armarios compartidos y despliegue escalable de los servicios en Kubernetes según la demanda real. |
+| Largo plazo (6–12 meses) | Social Interactions | Armarios compartidos entre amigos, prueba de prendas del armario de un amigo y despliegue escalable de los servicios en Kubernetes según la demanda real. |
 
 ## Video About-the-Team
 
-| **Sección del video** | **Inicio (hh:mm:ss)** | **Descripción** |
-|---|---|---|
-| | | |
+El video About-the-Team presenta al equipo **ReWear** y el proceso que siguió para desarrollar Mirage: la organización del trabajo en Sprints, las decisiones de arquitectura, la implementación de los productos digitales, su despliegue y la validación con usuarios. Incluye los testimonios de los integrantes sobre su aporte al proyecto y lo aprendido durante el curso.
+
+| **Campo** | **Detalle** |
+|---|---|
+| **URL YouTube** | [https://youtu.be/hYWluOwapeA](https://youtu.be/hYWluOwapeA) |
 
 # Bibliografía
 
@@ -6132,20 +6611,7 @@ Respecto a la experiencia de usuario, se recomienda realizar pruebas de usabilid
 
 <div style="page-break-after: always;"></div>
 
-## Anexo A. Videos de Exposiciones
-
-En este anexo se registran los enlaces privados de los videos de exposición de cada entrega del proyecto, publicados en Microsoft Stream.
-
-| **Entrega** | **Descripción** | **Enlace (Microsoft Stream)** | **Duración** |
-|---|---|---|---|
-| TB1 | Exposición de los Capítulos I a IV. |  |  |
-| TP | Exposición de los Capítulos V y VI. |  |  |
-| TB2 | Exposición del Capítulo VII (Sprint 1) y validación. |  |  |
-| TF | Exposición final del proyecto (Sprint 2 y conclusiones). |  |  |
-
-<div style="page-break-after: always;"></div>
-
-## Anexo B. Términos y Condiciones de Servicio
+## Anexo A. Términos y Condiciones de Servicio
 
 Los presentes términos se publican, en inglés (idioma por defecto) y en español latinoamericano, mediante un enlace en el footer de la Landing Page y de la aplicación Mirage. Su redacción se basa en los principios del *Software Engineering Code of Ethics and Professional Practice* de ACM/IEEE (interés público, cliente y empleador, producto, juicio profesional) y en el Código de Ética del Colegio de Ingenieros del Perú (CIP).
 
@@ -6173,7 +6639,7 @@ Los presentes términos se publican, en inglés (idioma por defecto) y en españ
 
 <div style="page-break-after: always;"></div>
 
-## Anexo C. Enlaces de artefactos
+## Anexo B. Enlaces de artefactos
 
 - Enlace de Miro: As-is y To-be : 
 [https://miro.com/welcomeonboard/SkNzcnk2TS9LOXVNUFNIZTZZWjJabDZSNGd3OGtJNjBScGtSL2JvMXF0b0NUS1pEY3ZseWJtaGc2QlQyTXBSOTFWcmVEa0Urd2UrY1BEUlltVm5EbTRacmZsZ0NhbjhxTXdGY2xMc0dFN0xlMkMzd2xWVklVNVJKcGkwVWFzYnd3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=442470584812](https://miro.com/welcomeonboard/SkNzcnk2TS9LOXVNUFNIZTZZWjJabDZSNGd3OGtJNjBScGtSL2JvMXF0b0NUS1pEY3ZseWJtaGc2QlQyTXBSOTFWcmVEa0Urd2UrY1BEUlltVm5EbTRacmZsZ0NhbjhxTXdGY2xMc0dFN0xlMkMzd2xWVklVNVJKcGkwVWFzYnd3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=442470584812)
