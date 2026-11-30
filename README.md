@@ -4627,6 +4627,22 @@ La siguiente tabla resume la ejecución de las suites automatizadas de cada repo
 | virtual-try-on-service | pytest-bdd | `pytest tests/test_garment_3d_model_bdd.py` | 6 escenarios aprobados |
 | mirage-mobile | Flutter Test | `flutter test` | 97 pruebas aprobadas y 1 omitida (prueba contra el servicio en vivo) |
 
+**Figura 1. Ejecución de las pruebas del IAM Service (CTest)**
+
+![Pruebas IAM Service](assets/tests-iam.PNG)
+
+**Figura 2. Ejecución de las pruebas del Digital Closet Service (CTest)**
+
+![Pruebas Digital Closet Service](assets/tests-closet.PNG)
+
+**Figura 3. Ejecución de las pruebas del Recommendation Service (CTest)**
+
+![Pruebas Recommendation Service](assets/tests-recommendation.PNG)
+
+**Figura 4. Ejecución de las pruebas del Virtual Try-On Service (Pytest)**
+
+![Pruebas Virtual Try-On Service](assets/tests-unit.PNG)
+
 #### Integration Tests
 
 Los Integration Tests verifican la interacción entre los endpoints de cada servicio y sus dependencias (Supabase, Neon y otros servicios de Mirage).
@@ -4667,6 +4683,10 @@ pytest tests/test_garment_3d_model_bdd.py -v
 ```
 
 La ejecución de `pytest-bdd` en el Virtual Try-On Service resultó en 6 escenarios aprobados.
+
+**Figura 5. Ejecución de los escenarios BDD del Virtual Try-On Service (pytest-bdd)**
+
+![Escenarios BDD Virtual Try-On Service](assets/tests-bdd.PNG)
 
 ##### iam-service – User authentication
 
@@ -5403,6 +5423,10 @@ Cada servicio administra su propio esquema mediante migraciones versionadas en s
 
 **Figura 6. Proyecto Supabase del Virtual Try-On Service (`3D_models`)**
 
+![Supabase Virtual Try-On](assets/deploy-supabase-tryon.PNG)
+
+*La Figura 6 muestra el bucket privado `accessory-models` del proyecto `3D_models`. Cada carpeta corresponde a una prenda y contiene el modelo 3D (`model.glb`), su variante para realidad aumentada (`model_ar.glb`), la fotografía de origen, la miniatura y los metadatos de la generación.*
+
 
 ### 7.2.1.8.	Team Collaboration Insights during Sprint.
 
@@ -5706,23 +5730,83 @@ Estos resultados proporcionan información cualitativa inicial para orientar mej
 
 **Evidencia audiovisual:** [Entrevista de validación de Mirage – YouTube](https://www.youtube.com/watch?v=YJrrvDJYsFw)
 
-#### Entrevista de Validación N.º X – [Segmento]
+#### Entrevista de Validación N.º 2 – Consumidor de Moda
+
+La segunda entrevista de validación estuvo dirigida a un estudiante universitario del segmento de consumidores de moda. Se presentó la aplicación con una cuenta de prueba y se recorrieron sus funcionalidades principales para recoger la opinión del participante.
+
+**Datos de la entrevista:**
 
 | **Campo** | **Descripción** |
 |---|---|
-| **Entrevistador** |  |
-| **Entrevistado** | [Nombres y apellidos] |
-| **Edad / Distrito** |  |
-| **Segmento objetivo** | [Consumidor de moda / Tienda de ropa] |
-| **Fecha** | [DD/MM/AAAA] |
-| **Inicio en el video / Duración** | [mm:ss] / [mm:ss] |
-| **Evidencia** | [Captura del video] · [URL de Microsoft Stream] |
+| **Entrevista** | Entrevista de Validación N.º 2 |
+| **Proyecto** | Mirage – ReWear |
+| **Segmento objetivo** | Consumidores de moda |
+| **Entrevistador** | Johanna Antuanete Ortiz Cardenas |
+| **Entrevistado** | Matías Medina, 21 años, estudiante de Ciencia de Datos |
+| **Fecha** | 29/11/2026 |
+| **Duración aproximada** | 11 minutos |
+| **Modalidad** | Demostración de funcionalidades y entrevista |
+| **Evidencia** | [Ver entrevista en YouTube](https://www.youtube.com/watch?v=idfYMu5fUow) |
 
-| **Tarea (user goal)** | **Resultado** (sí / con ayuda / no) | **Tiempo** | **Facilidad (1–5)** | **Observación** |
-|---|---|---|---|---|
-| VT0X | | | | |
+![Entrevista de validación N.º 2](assets/entrevista_2validacion.PNG)
 
-**Resumen de la entrevista:** [Apreciaciones principales del participante respecto a las tareas asignadas.]
+#### Desarrollo de la entrevista
+
+La entrevistadora presentó Mirage como un armario digital con inteligencia artificial que permite registrar prendas y accesorios, recibir recomendaciones de outfits, generar modelos 3D de accesorios, probarlos en realidad aumentada y compartir outfits en una comunidad.
+
+Antes de la demostración, el participante explicó su motivación: suele evitar probar prendas nuevas porque siente que no le quedarán bien por su contextura, por lo que se mantiene en el mismo estilo aunque le gustaría cambiarlo.
+
+Luego se recorrieron el inicio de sesión (correo o Google), la pantalla Home, el registro de unos lentes en el armario y la generación de su modelo 3D, la creación de un outfit de tres prendas, la generación del look sobre la foto del usuario, la comunidad Discover for you, el perfil con medidas y el chat de estilista, al que se pidió un outfit "para clases, sin blanco".
+
+#### Análisis de las respuestas
+
+| **Aspecto evaluado** | **Respuesta u observación del entrevistado** | **Análisis** |
+|---|---|---|
+| **Motivación de uso** | Evita probar prendas nuevas por temor a que no le queden bien y le gustaría cambiar de estilo. | Confirma el problema de inseguridad al elegir prendas y el valor de la prueba virtual para reducirlo. |
+| **Prueba virtual y modelos 3D** | Considera que ver las prendas en un modelo 3D le ayudaría a sentir menos rechazo a probar ropa nueva. | La visualización previa es la funcionalidad que más valor aporta para este perfil. |
+| **Outfits de tres prendas** | No percibe el límite de tres prendas como una restricción, porque la mayoría de personas usa tres prendas. | El límite actual es aceptable para el usuario, incluso considerando que los accesorios cuentan dentro del outfit. |
+| **Comunidad** | Echó en falta una forma de conseguir las prendas de los outfits que ve en la comunidad. | Oportunidad de conectar la comunidad con la compra de prendas similares. |
+| **Valoración general** | Opinó que la aplicación tiene lo necesario para funcionar como un armario virtual. | Percepción positiva del conjunto de funcionalidades. |
+
+#### Hallazgos principales
+
+1. **La prueba virtual reduce la inseguridad al elegir ropa:** el participante relacionó directamente el modelo 3D y la prueba virtual con su disposición a probar nuevos estilos.
+2. **Interés en comprar lo que se ve en la comunidad:** propuso que la inteligencia artificial busque en internet la prenda de un outfit de la comunidad, o una similar, para poder adquirirla.
+3. **Aceptación del límite de tres prendas por outfit.**
+4. **Valoración favorable de Mirage como armario virtual.**
+
+#### Recomendaciones de mejora
+
+- **Enlazar la comunidad con la compra:** sugerir prendas iguales o similares a las de un outfit de la comunidad, lo que se alinea con las tiendas aliadas (US20 y US22).
+- **Mantener el límite de tres prendas** e indicar claramente que los accesorios cuentan dentro del outfit.
+- **Reducir la espera percibida** durante la generación del modelo 3D y del look, mostrando el progreso del proceso.
+
+#### Conclusión de la entrevista
+
+La entrevista confirma que la prueba virtual y los modelos 3D responden a un problema real del segmento: la inseguridad al probar estilos nuevos. La principal oportunidad identificada es conectar los outfits de la comunidad con la compra de prendas, lo que refuerza el rol de las tiendas aliadas en el producto.
+
+**Evidencia audiovisual:** [Entrevista de validación N.º 2 de Mirage – YouTube](https://www.youtube.com/watch?v=idfYMu5fUow)
+
+#### Entrevista de Validación N.º 3 – Consumidor de Moda
+
+La tercera entrevista de validación estuvo dirigida a una participante del segmento de consumidores de moda y siguió el mismo guion de demostración de la entrevista anterior.
+
+**Datos de la entrevista:**
+
+| **Campo** | **Descripción** |
+|---|---|
+| **Entrevista** | Entrevista de Validación N.º 3 |
+| **Proyecto** | Mirage – ReWear |
+| **Segmento objetivo** | Consumidores de moda |
+| **Entrevistador** | Johanna Antuanete Ortiz Cardenas |
+| **Entrevistado** | Diana Rodríguez |
+| **Fecha** | 29/11/2026 |
+| **Modalidad** | Videollamada, demostración de funcionalidades y entrevista |
+| **Evidencia** | [Ver entrevista en YouTube](https://www.youtube.com/watch?v=Avin84up124) |
+
+![Entrevista de validación N.º 3](assets/entrevista_3validacion.PNG)
+
+**Evidencia audiovisual:** [Entrevista de validación N.º 3 de Mirage – YouTube](https://www.youtube.com/watch?v=Avin84up124)
 
 
 ### 7.3.3.	Evaluaciones según heurísticas.
