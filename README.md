@@ -4246,7 +4246,7 @@ El despliegue se realizará progresivamente, priorizando la validación de los c
 | **Mirage Backend / IAM Service** | C++ / Drogon | Contenedor Docker publicado como Web Service en Render. | [iam-service](https://github.com/G1-Emergentes/iam-service) |
 | **Digital Closet Service** | C++17 / Drogon | Contenedor Docker publicado como Web Service en Render. | [digital-closet-service](https://github.com/G1-Emergentes/digital-closet-service) |
 | **Recommendation Service** | C++ / Neon (pgvector) | Contenedor Docker publicado como Web Service en Render. | [recommendation-service](https://github.com/G1-Emergentes/recommendation-service) |
-| **Virtual Try-On Service** | Python / SPAR3D | Contenedor Docker con soporte de procesamiento 3D. | [virtual-try-on-service](https://github.com/G1-Emergentes/virtual-try-on-service) |
+| **Virtual Try-On Service** | Python / SPAR3D | Ejecución en un equipo con GPU, publicado mediante un túnel HTTPS de ngrok. | [virtual-try-on-service](https://github.com/G1-Emergentes/virtual-try-on-service) |
 | **Mirage Landing Page** | Angular / TypeScript + Node.js / Express | Frontend y backend del formulario publicados en Render, con base de datos Neon PostgreSQL. | [mi-landing-app](https://github.com/G1-Emergentes/mi-landing-app) |
 | **Social Interaction Service** | Node.js / Express | Web Service publicado en Render. | [social-interaction-service](https://github.com/G1-Emergentes/social-interaction-service) |
 | **Store Catalog Service** | C++17 / Drogon / Neon | Contenedor Docker publicado como Web Service en Render. | [store-catalog-service](https://github.com/G1-Emergentes/store-catalog-service) |
@@ -5955,7 +5955,7 @@ La guía **Mirage para tiendas** explica a las tiendas aliadas cómo autenticars
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review.
 
-Durante el Sprint 2 el equipo desplegó los productos digitales de Mirage en dos plataformas cloud. En **Render** se publicaron la Landing Page, el API Gateway, el IAM Service, el Digital Closet Service, el Social Interaction Service, el Recommendation Service y el Store Catalog Service, cada uno como Web Service construido desde su repositorio, con sus variables de entorno configuradas en la plataforma. En **AWS** se creó la instancia EC2 `mirage-server`, donde el stack de Mirage se ejecuta en contenedores Docker y se accede a la versión web de la aplicación mediante un túnel SSH.
+Durante el Sprint 2 el equipo desplegó los productos digitales de Mirage en dos plataformas cloud. En **Render** se publicaron la Landing Page, el API Gateway, el IAM Service, el Digital Closet Service, el Social Interaction Service, el Recommendation Service y el Store Catalog Service, cada uno como Web Service construido desde su repositorio, con sus variables de entorno configuradas en la plataforma. El Virtual Try-On Service, que requiere una GPU para generar los modelos 3D con SPAR3D, se publicó mediante un túnel HTTPS de **ngrok**. En **AWS** se creó la instancia EC2 `mirage-server`, donde el stack de Mirage se ejecuta en contenedores Docker y se accede a la versión web de la aplicación mediante un túnel SSH.
 
 #### Deployment Activities
 
@@ -5966,6 +5966,7 @@ Durante el Sprint 2 el equipo desplegó los productos digitales de Mirage en dos
 | Publicación del API Gateway | Render | Publicación del gateway como punto de entrada único de los Web Services y de la guía de integración para tiendas. |
 | Creación del servidor | AWS EC2 | Creación de la instancia `mirage-server` (t3.small, Ubuntu 24.04 LTS, zona us-east-2b) con un par de llaves para el acceso por SSH. |
 | Configuración de contenedores | AWS EC2 | Instalación de Docker 29.10.1 y Docker Compose v5.8.1 para ejecutar el stack de Mirage. |
+| Publicación del Virtual Try-On Service | ngrok | Publicación del servicio, que requiere GPU para ejecutar SPAR3D, mediante un túnel HTTPS de ngrok hacia el equipo donde se ejecuta. |
 | Integración de notificaciones | n8n | Publicación del flujo que recibe las solicitudes de alianza de la Landing Page y avisa al equipo en Discord. |
 
 #### URLs de los productos desplegados
@@ -5979,6 +5980,7 @@ Durante el Sprint 2 el equipo desplegó los productos digitales de Mirage en dos
 | Social Interaction Service | Render | https://mirage-social.onrender.com/ |
 | Recommendation Service | Render | https://mirage-recommendation.onrender.com |
 | Store Catalog Service | Render | https://mirage-store-catalog.onrender.com |
+| Virtual Try-On Service | Túnel ngrok | https://5670-181-66-137-136.ngrok-free.app/docs |
 | Flutter Web | AWS EC2 (túnel SSH) | http://127.0.0.1:8094 |
 | API Gateway | AWS EC2 (túnel SSH) | http://127.0.0.1:18088 |
 | Flutter Web | Local | http://127.0.0.1:8092 |
@@ -6540,6 +6542,7 @@ El video About-the-Product está dirigido a los visitantes de la Landing Page y 
 | **Campo** | **Detalle** |
 |---|---|
 | **URL YouTube (incrustado en la Landing Page)** | [https://youtu.be/qEPhjoOKy9A](https://youtu.be/qEPhjoOKy9A) |
+| **Duración** | 6:10 |
 
 
 # Conclusiones
@@ -6608,7 +6611,7 @@ El video About-the-Team presenta al equipo **ReWear** y el proceso que siguió p
 
 | **Campo** | **Detalle** |
 |---|---|
-| **URL YouTube** | [https://youtu.be/hYWluOwapeA](https://youtu.be/hYWluOwapeA) |
+| **URL YouTube** | [https://youtu.be/75B899nopEo](https://youtu.be/75B899nopEo) |
 
 # Bibliografía
 
