@@ -122,7 +122,7 @@
       <td>
         - Corrección del Capítulo VII según la retroalimentación del TB2.<br>
         - Registro de todos los repositorios de producto (Digital Closet, Recommendation y Landing Page).<br>
-        - Tablas de Development Evidence completas con los commits reales de los seis repositorios.<br>
+        - Tablas de Development Evidence completas con los commits reales de los repositorios de producto.<br>
         - Testing Suite Evidence basada en los archivos de prueba existentes en los repositorios.<br>
         - Sprint Backlog 1 con tareas de 4 a 8 horas.<br>
         - Guion de validación basado en user goals y plantilla de registro de entrevistas.<br>
@@ -130,7 +130,10 @@
         - Bibliografía en APA ampliada.<br>
         - Anexos: Términos y Condiciones de Servicio y Enlaces de artefactos.<br>
         - Student Outcome actualizado con las conclusiones del TF.<br>
-        - Sprint 2 y Video About-the-Team.<br>
+        - Papel de las tecnologías emergentes y uso de n8n en el Design Purpose (4.1.1).<br>
+        - Sprint 2: planning, backlog, evidencias de desarrollo, pruebas BDD, documentación de servicios, despliegue en Render y AWS, e insights del equipo.<br>
+        - Registro y análisis de las entrevistas de validación N.º 2 y N.º 3, y evaluación heurística con resultados.<br>
+        - Videos About-the-Product y About-the-Team.<br>
       </td>
     </tr>
   </tbody>
@@ -337,6 +340,8 @@ TF: Documenté el contrato OpenAPI del Social Interaction Service y los endpoint
  - [CAPÍTULO IV: Strategic-Level Software Design](#capítulo-iv-strategic-level-software-design)
   - [4.1. Strategic-Level Attribute-Driven Design](#41-strategic-level-attribute-driven-design)
     - [4.1.1. Design Purpose](#411-design-purpose)
+      - [Papel de las tecnologías emergentes en Mirage](#papel-de-las-tecnologías-emergentes-en-mirage)
+      - [Uso de n8n en Mirage](#uso-de-n8n-en-mirage)
     - [4.1.2. Attribute-Driven Design Inputs](#412-attribute-driven-design-inputs)
       - [4.1.2.1. Primary Functionality (Primary User Stories)](#4121-primary-functionality-primary-user-stories)
       - [4.1.2.2. Quality Attribute Scenarios](#4122-quality-attribute-scenarios)
@@ -449,6 +454,14 @@ TF: Documenté el contrato OpenAPI del Social Interaction Service y los endpoint
       - [7.2.1.7. Software Deployment Evidence for Sprint Review](#7217software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint](#7218team-collaboration-insights-during-sprint)
     - [7.2.2. Sprint 2](#722sprint-2)
+      - [7.2.2.1. Sprint Planning 2](#7221sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2](#7222sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review](#7223development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review](#7224testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review](#7225execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review](#7226services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review](#7227software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint](#7228team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews](#73validation-interviews)
     - [7.3.1. Diseño de Entrevistas](#731diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas](#732registro-de-entrevistas)
@@ -1566,6 +1579,12 @@ n8n es una plataforma de automatización de flujos de trabajo, de código abiert
 |---|---|---|---|
 | Solicitudes de alianza de tiendas | Webhook enviado por el backend de la Landing Page al registrar el formulario | Webhook con autenticación por encabezado → aviso al equipo en Discord → mensaje de WhatsApp a la tienda | Landing Page (Express, Prisma y Neon) |
 | Recomendaciones por WhatsApp | Mensaje del usuario en WhatsApp o ejecución programada | WhatsApp Trigger → búsqueda del usuario por número → solicitud HTTP al Recommendation Service → respuesta por WhatsApp | Recommendation Service e IAM Service |
+
+**Figura 1. Flujo de n8n para las solicitudes de alianza de la Landing Page**
+
+![Flujo de n8n para las solicitudes de alianza](assets/n8n_landing.jpeg)
+
+*La Figura 1 muestra el flujo de n8n del primer proceso: el nodo **Solicitud guardada** recibe por webhook la solicitud registrada en la Landing Page y el nodo **Avisar al equipo** la envía al canal de Discord del equipo ReWear.*
 
 **Justificación.** El uso de n8n se justifica por cuatro razones:
 
